@@ -6,7 +6,7 @@ describe("Report confirmation policy", () => {
     expect(reportConfirmationPolicy.channel).toBe("email");
   });
   it("identifies the requested confirmation sender", () => {
-    expect(reportConfirmationPolicy.sender).toBe("no-reply@ankshaastra.in");
+    expect(reportConfirmationPolicy.sender).toBe("namaankk@gmail.com");
   });
   it("asks customers to check after one hour", () => {
     expect(reportConfirmationPolicy.checkAfterHours).toBe(1);

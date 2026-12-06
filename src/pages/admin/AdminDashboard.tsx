@@ -415,7 +415,7 @@
 //   return (
 //     <div className="space-y-6">
 //       <div className="rounded-xl border border-primary/20 bg-gradient-to-br from-card to-background p-6">
-//         <h2 className="font-display text-xl font-semibold text-foreground">Ankshaastra Operations Platform</h2>
+//         <h2 className="font-display text-xl font-semibold text-foreground">Namaank Operations Platform</h2>
 //         <p className="text-muted-foreground mt-2 text-sm max-w-2xl">
 //           Central hub for the Namaank website —
 //           orders, GST invoices, email notifications, and workflow orchestration.
@@ -1090,7 +1090,7 @@ const AdminDashboard = () => {
   return (
     <div className="space-y-6">
       <div className="rounded-xl border border-primary/20 bg-gradient-to-br from-card to-background p-6">
-        <h2 className="font-display text-xl font-semibold text-foreground">Ankshaastra Operations Platform</h2>
+        <h2 className="font-display text-xl font-semibold text-foreground">Namaank Operations Platform</h2>
         <p className="text-muted-foreground mt-2 text-sm max-w-2xl">
           Central hub for the Namaank website —
           orders, GST invoices, email notifications, and workflow orchestration.

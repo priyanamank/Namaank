@@ -152,7 +152,7 @@ function footprints(c: Ctx, p: PDFPage, cx = 462, cy = 1172) {
   p.drawImage(c.fp, { x: X(cx - w / 2), y: Y(cy + h / 2), width: w * K, height: h * K });
 }
 function footer(c: Ctx, p: PDFPage) {
-  const t = "WWW.ANKSHAASTRA.COM", size = 20 * K, track = 11 * K;
+  const t = "WWW.NAMAANK.IN", size = 20 * K, track = 11 * K;
   const total = [...t].reduce((a, ch) => a + c.f.foot.widthOfTextAtSize(ch, size) + track, -track);
   let x = X(462) - total / 2;
   for (const ch of t) { p.drawText(ch, { x, y: Y(1228) - size * 0.34, size, font: c.f.foot, color: ORANGE }); x += c.f.foot.widthOfTextAtSize(ch, size) + track; }
@@ -469,7 +469,7 @@ export async function buildNameFinderReport(
   if (!/^\d{4}-\d{2}-\d{2}$/.test(input.dob)) throw new Error("Date of birth is required");
   const doc = await PDFDocument.create();
   doc.setTitle("Numerologically Aligned Baby Names");
-  doc.setProducer("Ankshaastra");
+  doc.setProducer("Namaank");
 
   let f: Fonts;
   const af = assets.fonts;

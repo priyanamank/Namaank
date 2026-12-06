@@ -9,7 +9,7 @@
 //  *      for the same payment can never produce a duplicate).
 //  *   3. Generate the PDF (same generator the admin panel uses), upload it to
 //  *      the "name-check-reports" bucket, store the CRM summary on the row.
-//  *   4. Email every PDF in ONE mail from no-reply@ankshaastra.in with a hidden
+//  *   4. Email every PDF in ONE mail from namaankk@gmail.com with a hidden
 //  *      BCC copy to the admin mailbox; stamp emailed_at / message id on the rows
 //  *      (the mail itself is also written to email_logs by sendEmail()).
 //  * If anything fails the row keeps auto_status = 'failed' + auto_error, and a
@@ -381,7 +381,7 @@
 //     }
 
 //     // ---- one email, all PDFs attached ----
-//     const bcc = (process.env.NAME_CHECK_BCC || 'himansshu@ankshaastra.in').trim();
+//     const bcc = (process.env.NAME_CHECK_BCC || '').trim();
 //     const replyTo = process.env.NAME_CHECK_REPLY_TO?.trim() || undefined;
 //     // Subject / file name: "PersonName_Name Check_M4B6" (several persons joined with " & ").
 //     const tag = (i: RowInfo) => `M${i.mulank}B${i.bhagyank}`;
@@ -393,7 +393,7 @@
 //       'It highlights the key observations regarding your name vibration and clearly states whether name correction is required or not.\n\n' +
 //       'Kindly review it at your convenience.\n\n' +
 //       'If you would like the report to be explained over a phone call, you may request the same.\n\n' +
-//       'Warm Regards,\nAnkshaastra – Empower Your Name';
+//       'Warm Regards,\nNamaank – Name. Number. Destiny.';
 //     const bodyHtml = wrapEmailLayout(
 //       `<p style="margin:0 0 16px;">${message.replace(/\r?\n/g, '<br/>')}</p>`,
 //       subjectLine,
@@ -474,7 +474,7 @@
  *      for the same payment can never produce a duplicate).
  *   3. Generate the PDF (same generator the admin panel uses), upload it to
  *      the "name-check-reports" bucket, store the CRM summary on the row.
- *   4. Email every PDF in ONE mail from no-reply@ankshaastra.in with a hidden
+ *   4. Email every PDF in ONE mail from namaankk@gmail.com with a hidden
  *      BCC copy to the admin mailbox; stamp emailed_at / message id on the rows
  *      (the mail itself is also written to email_logs by sendEmail()).
  * If anything fails the row keeps auto_status = 'failed' + auto_error, and a
@@ -854,7 +854,7 @@ async function processNameCheckOrderInner(orderId: string): Promise<NameCheckAut
     }
 
     // ---- one email, all PDFs attached ----
-    const bcc = (process.env.NAME_CHECK_BCC || 'himansshu@ankshaastra.in').trim();
+    const bcc = (process.env.NAME_CHECK_BCC || '').trim();
     const replyTo = process.env.NAME_CHECK_REPLY_TO?.trim() || undefined;
     // Subject / file name: "PersonName_Name Check_M4B6" (several persons joined with " & ").
     const tag = (i: RowInfo) => `M${i.mulank}B${i.bhagyank}`;
@@ -866,7 +866,7 @@ async function processNameCheckOrderInner(orderId: string): Promise<NameCheckAut
       'It highlights the key observations regarding your name vibration and clearly states whether name correction is required or not.\n\n' +
       'Kindly review it at your convenience.\n\n' +
       'If you would like the report to be explained over a phone call, you may request the same.\n\n' +
-      'Warm Regards,\nAnkshaastra – Empower Your Name';
+      'Warm Regards,\nNamaank – Name. Number. Destiny.';
     const bodyHtml = wrapEmailLayout(
       `<p style="margin:0 0 16px;">${message.replace(/\r?\n/g, '<br/>')}</p>`,
       subjectLine,

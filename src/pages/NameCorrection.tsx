@@ -20,7 +20,7 @@ import heroMobile from "@/assets/name-check-mobile-restored.webp";
 
 const faqs = [
   { q: "Will this change my name in official documents?", a: "No. The corrected name can be used in your signature, social media, business cards, and daily life. Legal documentation change is optional and entirely up to you." },
-  { q: "How is this different from a software-generated report?", a: "Every report is personally analyzed by Himansshu Agarwal Ji using Chaldean and Vedic numerology — not auto-generated PDFs." },
+  { q: "How is this different from a software-generated report?", a: "Every report is based on your exact name and date of birth, using Chaldean and Vedic numerology, and is written specifically for you." },
   { q: "How long does delivery take?", a: "Name Check: 12–24 hours. Check your email / spam box after 6 hours. Name Correction: 24–48 hours. Complete Blueprint: 24–28 hours. Name Correction and Complete Blueprint reports are delivered on WhatsApp." },
   { q: "What information do I need to provide?", a: "Your full name, date of birth, time and place of birth (if available)." },
   { q: "Is a call consultation included?", a: "A call consultation is included in Name Correction and Complete Blueprint. It is not included in Name Check." },
@@ -43,7 +43,7 @@ export default function NameCorrection() {
   };
   return (
     <Layout minimal>
-      <SEOHead title="Name Correction Report by Himansshu Agarwal Ji" description="Expert-led Name Check and Name Correction reports with personalised numerological analysis by Himansshu Agarwal Ji." canonical="/services/name-correction" jsonLd={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
+      <SEOHead title="Name Check & Name Correction Report" description="Expert-led Name Check and Name Correction reports with personalised numerological analysis." canonical="/services/name-correction" jsonLd={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
       <div className="name-ad-page pb-20 lg:pb-0 font-body">
         <section aria-label="Name Check report" className="relative overflow-hidden isolate">
           <Button variant="ghost" onClick={scrollToPackages} aria-label="Get Name Check — scroll to package selection" className="block h-auto w-full cursor-pointer rounded-none border-0 bg-transparent p-0 hover:bg-transparent">

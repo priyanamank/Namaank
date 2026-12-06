@@ -62,7 +62,7 @@ const RefundPolicy = () => {
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">7. Contact for Queries</h2>
             <p>If you have questions about this policy before purchasing:</p>
-            <p className="font-semibold">Ankshaastra Occult Experts LLP</p>
+            <p className="font-semibold">Namaank</p>
             <p>Phone: <a href={brand.phoneHref} className="text-primary hover:underline">{brand.phoneDigits}</a></p>
           </div>
         </div>

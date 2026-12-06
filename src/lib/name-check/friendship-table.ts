@@ -1,7 +1,7 @@
 
 /**
  * FRIENDSHIP TABLE
- * Source: Ankshaastra "Name Check Output" reference doc (Himansshu Agarwal).
+ * Source: Namaank "Name Check Output" reference doc.
  *
  * The same table is used for BOTH lookups:
  *   - Mulank (core number)  -> relation of First/Full Name Number

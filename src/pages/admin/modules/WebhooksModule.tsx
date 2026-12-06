@@ -54,7 +54,7 @@
 
 // const WEBSITE_OPTIONS: { value: WebsiteFilter; label: string }[] = [
 //   { value: "all", label: "All Websites" },
-//   { value: "ankshaastra", label: "ankshaastra.com" },
+//   { value: "ankshaastra", label: "namaank.in" },
 //   { value: "miracle-baby", label: "miraclebaby" },
 //   { value: "empower", label: "empower" },
 // ];
@@ -664,7 +664,7 @@ const PAGE_SIZE = 10;
 
 const WEBSITE_OPTIONS: { value: WebsiteFilter; label: string }[] = [
   { value: "all", label: "All Websites" },
-  { value: "ankshaastra", label: "ankshaastra.com" },
+  { value: "ankshaastra", label: "namaank.in" },
   { value: "miracle-baby", label: "miraclebaby" },
   { value: "empower", label: "empower" },
   { value: "shop", label: "shop" },

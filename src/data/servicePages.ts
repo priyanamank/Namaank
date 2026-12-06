@@ -13,7 +13,7 @@ export type ServicePage = {
 const hubPages: ServicePage[] = [
   {
     title: "1:1 Call Consultation",
-    description: "Structured personal consultation with Himansshu Agarwal Ji over audio or video call.",
+    description: "Structured personal consultation with our numerology expert over audio or video call.",
     category: "Consultation",
     price: pricing.audioCall.min45,
     gst_rate: 18,
@@ -29,7 +29,7 @@ const hubPages: ServicePage[] = [
   },
   {
     title: "Name Correction",
-    description: "Correct your name vibration with a personalized numerology report and guidance from Himansshu Agarwal Ji.",
+    description: "Correct your name vibration with a personalized numerology report and guidance from Namaank.",
     category: "Name & Numerology",
     price: pricing.nameCorrection.standard,
     gst_rate: 18,

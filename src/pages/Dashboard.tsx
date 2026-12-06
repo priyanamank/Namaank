@@ -150,7 +150,7 @@
 
 //           <TabsContent value="invoices" className="mt-6">
 //             <Card>
-//               <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download GST invoices for completed orders.</CardDescription></CardHeader>
+//               <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download invoices for completed orders.</CardDescription></CardHeader>
 //               <CardContent>
 //                 {loading ? <Loader2 className="w-6 h-6 animate-spin text-primary" /> :
 //                   invoices.length === 0 ? <p className="text-muted-foreground py-8 text-center">No invoices yet.</p> :
@@ -376,7 +376,7 @@
 
 //           <TabsContent value="invoices" className="mt-6">
 //             <Card>
-//               <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download GST invoices for completed orders.</CardDescription></CardHeader>
+//               <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download invoices for completed orders.</CardDescription></CardHeader>
 //               <CardContent>
 //                 {loading ? <Loader2 className="w-6 h-6 animate-spin text-primary" /> :
 //                   invoices.length === 0 ? <p className="text-muted-foreground py-8 text-center">No invoices yet.</p> :
@@ -589,7 +589,7 @@
 
 //           <TabsContent value="invoices" className="mt-6">
 //             <Card>
-//               <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download GST invoices for completed orders.</CardDescription></CardHeader>
+//               <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download invoices for completed orders.</CardDescription></CardHeader>
 //               <CardContent>
 //                 {loading ? <Loader2 className="w-6 h-6 animate-spin text-primary" /> :
 //                   invoices.length === 0 ? <p className="text-muted-foreground py-8 text-center">No invoices yet.</p> :
@@ -797,7 +797,7 @@ const Dashboard = () => {
 
           <TabsContent value="invoices" className="mt-6">
             <Card>
-              <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download GST invoices for completed orders.</CardDescription></CardHeader>
+              <CardHeader><CardTitle>My Invoices</CardTitle><CardDescription>Download invoices for completed orders.</CardDescription></CardHeader>
               <CardContent>
                 {loading ? <Loader2 className="w-6 h-6 animate-spin text-primary" /> :
                   invoices.length === 0 ? <p className="text-muted-foreground py-8 text-center">No invoices yet.</p> :

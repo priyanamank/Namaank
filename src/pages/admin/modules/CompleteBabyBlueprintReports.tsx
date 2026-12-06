@@ -285,10 +285,10 @@
 // //   }
 // // }
 
-// // /** Download name: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" */
+// // /** Download name: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" */
 // // function buildDownloadFilename(r: BabyReportRow): string {
 // //   const base = (r.option1_name || r.customer_name || "Report").replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim() || "Report";
-// //   return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+// //   return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 // // }
 
 // // export default function CompleteBabyBlueprintReports() {
@@ -552,7 +552,7 @@
 // //     setEmailTo(r.email || "");
 // //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 // //     setEmailMessage(
-// //       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+// //       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 // //     );
 // //   };
 
@@ -1478,7 +1478,7 @@
 // //     setEmailTo(r.email || "");
 // //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 // //     setEmailMessage(
-// //       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+// //       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 // //     );
 // //   };
 
@@ -2146,10 +2146,10 @@
 //   }
 // }
 
-// /** Download name: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" */
+// /** Download name: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" */
 // function buildDownloadFilename(r: BabyReportRow): string {
 //   const base = ([r.option1_name, r.option2_name].find((n) => !isNaName(n)) || r.customer_name || "Report").replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim() || "Report";
-//   return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+//   return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 // }
 
 // /** Supabase object keys: keep letters, digits, spaces and a few safe symbols; everything else becomes "_". */
@@ -2363,7 +2363,7 @@
 
 //       const blob = completeBabyBlueprintReportPdfToBlob(bytes);
 //       // Stored under the readable file name so Preview / Print / "Save as" show it too:
-//       //   <report id>/<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf
+//       //   <report id>/<Option 1 name>_Complete Baby Blueprint_Namaank.pdf
 //       const filePath = `${r.report_id}/${storageSafeName(buildDownloadFilename(r))}`;
 //       const { error: uploadError } = await supabase.storage.from(STORAGE_BUCKET).upload(filePath, blob, { contentType: "application/pdf", upsert: true });
 //       if (uploadError) throw uploadError;
@@ -2435,7 +2435,7 @@
 //     setEmailTo(r.email || "");
 //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 //     setEmailMessage(
-//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 //     );
 //   };
 
@@ -3102,10 +3102,10 @@
 //   }
 // }
 
-// /** Download name: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" */
+// /** Download name: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" */
 // function buildDownloadFilename(r: BabyReportRow): string {
 //   const base = (r.option1_name || r.customer_name || "Report").replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim() || "Report";
-//   return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+//   return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 // }
 
 // export default function CompleteBabyBlueprintReports() {
@@ -3369,7 +3369,7 @@
 //     setEmailTo(r.email || "");
 //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 //     setEmailMessage(
-//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 //     );
 //   };
 
@@ -4295,7 +4295,7 @@
 //     setEmailTo(r.email || "");
 //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 //     setEmailMessage(
-//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 //     );
 //   };
 
@@ -4961,10 +4961,10 @@
 //   }
 // }
 
-// /** Download name: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" */
+// /** Download name: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" */
 // function buildDownloadFilename(r: BabyReportRow): string {
 //   const base = (r.option1_name || r.customer_name || "Report").replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim() || "Report";
-//   return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+//   return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 // }
 
 // export default function CompleteBabyBlueprintReports() {
@@ -5228,7 +5228,7 @@
 //     setEmailTo(r.email || "");
 //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 //     setEmailMessage(
-//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 //     );
 //   };
 
@@ -6154,7 +6154,7 @@
 //     setEmailTo(r.email || "");
 //     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
 //     setEmailMessage(
-//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+//       "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 //     );
 //   };
 
@@ -6822,12 +6822,12 @@ async function getCurrentAdminId(): Promise<string | null> {
   }
 }
 
-/** Download name: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" */
+/** Download name: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" */
 function buildDownloadFilename(r: BabyReportRow): string {
   // An option may hold several names separated by "/" — the file name uses only the first one.
   const picked = [r.option1_name, r.option2_name].find((n) => !isNaName(n)) || r.customer_name || "Report";
   const base = (picked.split(/[\/|;,]/)[0] ?? "").replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim() || "Report";
-  return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+  return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 }
 
 /** Supabase object keys: keep letters, digits, spaces and a few safe symbols; everything else becomes "_". */
@@ -7041,7 +7041,7 @@ export default function CompleteBabyBlueprintReports() {
 
       const blob = completeBabyBlueprintReportPdfToBlob(bytes);
       // Stored under the readable file name so Preview / Print / "Save as" show it too:
-      //   <report id>/<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf
+      //   <report id>/<Option 1 name>_Complete Baby Blueprint_Namaank.pdf
       const filePath = `${r.report_id}/${storageSafeName(buildDownloadFilename(r))}`;
       const { error: uploadError } = await supabase.storage.from(STORAGE_BUCKET).upload(filePath, blob, { contentType: "application/pdf", upsert: true });
       if (uploadError) throw uploadError;
@@ -7113,7 +7113,7 @@ export default function CompleteBabyBlueprintReports() {
     setEmailTo(r.email || "");
     setEmailSubject(`Your Complete Baby Blueprint Report — ${r.report_id}`);
     setEmailMessage(
-      "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+      "Namaste, 🙏\n\nPlease find attached the Complete Baby Blueprint Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
     );
   };
 

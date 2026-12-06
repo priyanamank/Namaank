@@ -95,6 +95,6 @@ export function reportMessage(tier: PackageTier, name: string, pdfUrl: string): 
     "Please let us know if you have any questions.",
     "",
     "Regards,",
-    "Ankshaastra-Empower Your Name",
+    "Namaank – Name. Number. Destiny.",
   ].join("\n");
 }

@@ -1,4 +1,4 @@
-/** GSTR-1 invoice category per Empower & Ankshaastra GST rules. */
+/** GSTR-1 invoice category per Empower & Namaank GST rules. */
 
 export type GstrCategory = 'B2B' | 'B2CS' | 'B2CL' | 'CDNR' | 'CDNUR';
 

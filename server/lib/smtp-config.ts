@@ -35,9 +35,12 @@ export function resolveSmtpConfig(): SmtpConfig {
   let host = trim(process.env.SMTP_HOST);
   let user = trim(process.env.SMTP_USER);
   const pass = trim(process.env.SMTP_PASSWORD || process.env.SMTP_PASS);
-  const from = trim(process.env.EMAIL_FROM);
-  const port = Number(process.env.SMTP_PORT || 587);
-  const secure = process.env.SMTP_SECURE === 'true';
+  // Gmail convenience: with only SMTP_USER (a @gmail.com address) + SMTP_PASSWORD (an App Password) set,
+  // use Gmail's SMTP server and send as "Namaank <that address>".
+  if (!host && /@gmail\.com$/i.test(user)) host = 'smtp.gmail.com';
+  const from = trim(process.env.EMAIL_FROM) || (user ? `Namaank <${user}>` : '');
+  const port = Number(process.env.SMTP_PORT || (host === 'smtp.gmail.com' ? 465 : 587));
+  const secure = process.env.SMTP_SECURE ? process.env.SMTP_SECURE === 'true' : port === 465;
 
   if (host && looksLikeEmailAddress(host)) {
     const mailbox = host;
@@ -60,14 +63,14 @@ export function resolveSmtpConfig(): SmtpConfig {
 }
 /**
  * Per-site sender. The Shopify store (shop.ankshaastra.com) sends from
- * no-reply@ankshaastra.in by default. Everything else keeps the global SMTP_* / EMAIL_FROM.
+ * namaankk@gmail.com by default. Everything else keeps the global SMTP_* / EMAIL_FROM.
  *
  * Optional overrides (Vercel env), all fall back to the global SMTP_* values:
  *   SHOP_EMAIL_FROM, SHOP_SMTP_HOST, SHOP_SMTP_PORT, SHOP_SMTP_SECURE,
  *   SHOP_SMTP_USER, SHOP_SMTP_PASSWORD
  */
-export const SHOP_DEFAULT_FROM = 'Ankshaastra <no-reply@ankshaastra.in>';
-export const SHOP_DEFAULT_ADMIN_EMAIL = 'orders@ankshaastra.in';
+export const SHOP_DEFAULT_FROM = 'Namaank <namaankk@gmail.com>';
+export const SHOP_DEFAULT_ADMIN_EMAIL = 'namaankk@gmail.com';
 
 export function isShopSite(site?: string | null): boolean {
   return String(site || '').trim().toLowerCase().startsWith('shop.');
@@ -130,7 +133,7 @@ export function assertSmtpConfigured(): SmtpConfig {
 
   if (looksLikeEmailAddress(cfg.host)) {
     throw new Error(
-      `SMTP_HOST must be a mail server hostname (e.g. mail.ankshaastra.com), not "${cfg.host}". Use SMTP_USER for the mailbox address.`,
+      `SMTP_HOST must be a mail server hostname (e.g. smtp.gmail.com), not "${cfg.host}". Use SMTP_USER for the mailbox address.`,
     );
   }
 
@@ -154,7 +157,7 @@ export function formatSmtpError(error: unknown, host?: string): string {
   if (/getaddrinfo/i.test(message)) {
     const badHost = host || message.split(/\s+/).pop();
     if (badHost && looksLikeEmailAddress(badHost)) {
-      return `SMTP_HOST is set to "${badHost}" (an email address). Use your mail server hostname instead (e.g. mail.ankshaastra.com) and put the mailbox in SMTP_USER.`;
+      return `SMTP_HOST is set to "${badHost}" (an email address). Use your mail server hostname instead (e.g. smtp.gmail.com) and put the mailbox in SMTP_USER.`;
     }
     return `DNS lookup failed for SMTP host${badHost ? ` "${badHost}"` : ''}. Verify SMTP_HOST is correct and reachable from Vercel.`;
   }

@@ -111,6 +111,6 @@ export function buildAnalysisMessage(dob: string, rows: NameAnalysis[], mulank?:
   });
   const best = rows.filter((r) => r.grade === "good").map((r) => r.name);
   if (best.length) lines.push(`⭐ *Our recommendation:* ${best.join(", ")}`, "");
-  lines.push("Let us know which name you would like to finalise. We will share the complete report for it.", "", "*Warm Regards,*", "*Ankshaastra – Empower Your Name*");
+  lines.push("Let us know which name you would like to finalise. We will share the complete report for it.", "", "*Warm Regards,*", "*Namaank – Name. Number. Destiny.*");
   return lines.join("\n");
 }

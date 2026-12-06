@@ -62,8 +62,8 @@ export const standaloneServices: StandaloneService[] = [
       "Explains vibration match and impact",
       "Delivered with practical implementation tips",
     ],
-    seoTitle: "Lucky Vehicle Number | Ankshaastra Numerology",
-    seoDescription: "Get a personalized lucky vehicle number through numerology by Himansshu Agarwal Ji. ₹1,499 — expert analysis and recommendations.",
+    seoTitle: "Lucky Vehicle Number | Namaank Numerology",
+    seoDescription: "Get a personalized lucky vehicle number through numerology. ₹1,499 — expert analysis and recommendations.",
   },
   {
     slug: "lucky-vehicle-color",
@@ -83,8 +83,8 @@ export const standaloneServices: StandaloneService[] = [
       "Simple reasoning you can apply when buying",
       "Quick turnaround after form submission",
     ],
-    seoTitle: "Lucky Vehicle Color | Ankshaastra Numerology",
-    seoDescription: "Find your lucky vehicle color through numerology. ₹497 — personalized guidance from Ankshaastra.",
+    seoTitle: "Lucky Vehicle Color | Namaank Numerology",
+    seoDescription: "Find your lucky vehicle color through numerology. ₹497 — personalized guidance from Namaank.",
   },
   {
     slug: "lucky-vehicle-purchase-date",
@@ -104,7 +104,7 @@ export const standaloneServices: StandaloneService[] = [
       "Avoids conflicting planetary/numerology periods",
       "Clear calendar-style recommendations",
     ],
-    seoTitle: "Lucky Vehicle Purchase Date | Ankshaastra",
+    seoTitle: "Lucky Vehicle Purchase Date | Namaank",
     seoDescription: "Auspicious vehicle purchase dates through numerology. ₹1,097 — expert timing guidance.",
   },
   {
@@ -124,7 +124,7 @@ export const standaloneServices: StandaloneService[] = [
       "Compatibility with Mulank & Bhagyank",
       "Actionable change guidance",
     ],
-    seoTitle: "Lucky Mobile Number | Ankshaastra Numerology",
+    seoTitle: "Lucky Mobile Number | Namaank Numerology",
     seoDescription: "Lucky mobile number numerology analysis. ₹1,499 — personalized recommendations.",
   },
   {
@@ -144,7 +144,7 @@ export const standaloneServices: StandaloneService[] = [
       "Impact on home energy and family harmony",
       "Expert summary with clear next steps",
     ],
-    seoTitle: "Lucky Flat Number | Ankshaastra Numerology",
+    seoTitle: "Lucky Flat Number | Namaank Numerology",
     seoDescription: "Lucky flat and plot number numerology. ₹1,097 — expert residential number guidance.",
   },
   {
@@ -171,7 +171,7 @@ export const standaloneServices: StandaloneService[] = [
       "Delivered with expert interpretation",
       "100% confidential process",
     ],
-    seoTitle: "Relationship Analysis | Ankshaastra Numerology",
+    seoTitle: "Relationship Analysis | Namaank Numerology",
     seoDescription: "Relationship compatibility numerology analysis. ₹917 — clarity for love and partnership.",
   },
   {
@@ -185,10 +185,10 @@ export const standaloneServices: StandaloneService[] = [
     listingType: "service",
     icon: Building2,
     subtitle: "Align your business name vibration for growth, visibility, and stability.",
-    description: "Strategic business name numerology correction by Himansshu Agarwal Ji.",
+    description: "Strategic business name numerology correction by Namaank.",
     quickSummary: ["Current name vibration audit", "Corrected name options", "Brand growth alignment", "Implementation guidance"],
     features: ["Expert business numerology review", "Multiple aligned name suggestions", "Clear yes/no recommendation", "PDF summary delivery"],
-    seoTitle: "Business Name Correction | Ankshaastra",
+    seoTitle: "Business Name Correction | Namaank",
     seoDescription: "Business name correction through numerology. ₹4,967 — grow with an aligned brand name.",
   },
   {
@@ -222,7 +222,7 @@ export const standaloneServices: StandaloneService[] = [
     description: "Tagline numerology analysis for messaging that resonates and converts.",
     quickSummary: ["Tagline vibration score", "Alignment with business name", "Suggested improvements", "Brand messaging clarity"],
     features: ["Expert tagline review", "Numerology compound analysis", "Actionable corrections"],
-    seoTitle: "Business Tagline Analysis | Ankshaastra",
+    seoTitle: "Business Tagline Analysis | Namaank",
     seoDescription: "Business tagline numerology analysis. ₹1,457.",
   },
   {
@@ -290,7 +290,7 @@ export const standaloneServices: StandaloneService[] = [
     description: "Numerology review of plot numbers before you commit.",
     quickSummary: ["Plot number vibration check", "Suitability for your business", "Alternative suggestions"],
     features: ["Expert property numerology", "Clear recommendation"],
-    seoTitle: "Plot Number Analysis | Ankshaastra",
+    seoTitle: "Plot Number Analysis | Namaank",
     seoDescription: "Plot number numerology analysis. ₹1,457.",
   },
   {
@@ -324,7 +324,7 @@ export const standaloneServices: StandaloneService[] = [
     description: "Complete numerology review of commercial property numbers and energy.",
     quickSummary: ["Space number audit", "Business-owner alignment", "Lease decision support"],
     features: ["In-depth commercial review", "Risk and opportunity summary"],
-    seoTitle: "Commercial Space Analysis | Ankshaastra",
+    seoTitle: "Commercial Space Analysis | Namaank",
     seoDescription: "Commercial space numerology. ₹2,447.",
   },
   {
@@ -341,7 +341,7 @@ export const standaloneServices: StandaloneService[] = [
     description: "Numerology compatibility analysis for business partners and co-founders.",
     quickSummary: ["Partner chart comparison", "Strengths and conflict zones", "Partnership timing insights"],
     features: ["Two-person business numerology", "Clear partnership guidance", "Confidential analysis"],
-    seoTitle: "Business Partner Compatibility | Ankshaastra",
+    seoTitle: "Business Partner Compatibility | Namaank",
     seoDescription: "Business partner numerology compatibility. ₹1,997.",
   },
 ];

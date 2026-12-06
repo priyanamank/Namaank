@@ -34,7 +34,7 @@ const invoiceData: InvoiceTemplateData = {
   invoiceNumber: "INV-TEST-00001",
   invoiceDate: "28/05/2026",
   dueDate: "28/05/2026",
-  businessName: "Ankshaastra Occult Experts LLP",
+  businessName: "Namaank",
   customerName: "Test Customer",
   serviceTitle: "Test Service",
   sacCode: "999799",

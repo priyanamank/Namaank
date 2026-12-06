@@ -11,10 +11,10 @@ const TermsOfService = () => {
 
           <div className="prose prose-sm md:prose-base max-w-none text-foreground/80 space-y-6">
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">1. Acceptance of Terms</h2>
-            <p>By accessing or using Ankshaastra services, you agree to be bound by these Terms of Service.</p>
+            <p>By accessing or using Namaank services, you agree to be bound by these Terms of Service.</p>
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">2. Service Description</h2>
-            <p>Ankshaastra provides numerology-based name correction reports and related consultation services. Our services are based on traditional numerology principles and are intended for guidance purposes only.</p>
+            <p>Namaank provides numerology-based name correction reports and related consultation services. Our services are based on traditional numerology principles and are intended for guidance purposes only.</p>
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">3. Disclaimer</h2>
             <ul className="list-disc pl-6 space-y-1">
@@ -27,7 +27,7 @@ const TermsOfService = () => {
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">4. Intellectual Property</h2>
             <ul className="list-disc pl-6 space-y-1">
-              <li>All reports, content, and materials are the intellectual property of Ankshaastra</li>
+              <li>All reports, content, and materials are the intellectual property of Namaank</li>
               <li>Reports are for personal use only and may not be reproduced, shared, or resold</li>
               <li>Unauthorized distribution may result in legal action</li>
             </ul>
@@ -41,7 +41,7 @@ const TermsOfService = () => {
             </ul>
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">6. Limitation of Liability</h2>
-            <p>Ankshaastra shall not be liable for:</p>
+            <p>Namaank shall not be liable for:</p>
             <ul className="list-disc pl-6 space-y-1">
               <li>Any indirect, incidental, or consequential damages</li>
               <li>Decisions made based on our reports</li>
@@ -54,7 +54,7 @@ const TermsOfService = () => {
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">8. Contact Information</h2>
             <p>For questions about these Terms of Service:</p>
-            <p className="font-semibold">Ankshaastra Occult Experts LLP</p>
+            <p className="font-semibold">Namaank</p>
             <p>Phone: <a href={brand.phoneHref} className="text-primary hover:underline">{brand.phoneDigits}</a></p>
           </div>
         </div>

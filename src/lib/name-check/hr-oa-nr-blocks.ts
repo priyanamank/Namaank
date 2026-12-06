@@ -450,7 +450,7 @@
 /**
  * HR / OA / NR RULE TEXT BLOCKS
  * Exact wording transcribed from the client's UPDATED "Name Check Output"
- * doc (Himansshu Agarwal, Ankshaastra) — the 18-rule revision that
+ * doc (Namaank reference) — the 18-rule revision that
  * replaces the original 39-rule version.
  *
  * Each rule also carries a short `condition` description (in comments,

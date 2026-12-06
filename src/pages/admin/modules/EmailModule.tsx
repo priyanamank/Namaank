@@ -44,7 +44,7 @@
 // //             Send test email
 // //           </CardTitle>
 // //           <CardDescription>
-// //             Verify SMTP on Vercel: SMTP_HOST must be a server hostname (e.g. mail.ankshaastra.com), not your mailbox email. Use SMTP_USER for Mail@ankshaastra.com, SMTP_PASSWORD or SMTP_PASS, SMTP_PORT, and EMAIL_FROM.
+// //             Verify SMTP on Vercel: SMTP_HOST must be a server hostname (e.g. smtp.gmail.com), not your mailbox email. Use SMTP_USER for namaankk@gmail.com, SMTP_PASSWORD or SMTP_PASS, SMTP_PORT, and EMAIL_FROM.
 // //           </CardDescription>
 // //         </CardHeader>
 // //         <CardContent>
@@ -174,7 +174,7 @@
 
 // const WEBSITE_OPTIONS: { value: WebsiteFilter; label: string }[] = [
 //   { value: "all", label: "All Websites" },
-//   { value: "ankshaastra", label: "Ankshaastra" },
+//   { value: "ankshaastra", label: "Namaank" },
 //   { value: "miracle-baby", label: "Miracle Baby" },
 //   { value: "empower", label: "Empower" },
 // ];
@@ -471,7 +471,7 @@
 //             Send test email
 //           </CardTitle>
 //           <CardDescription>
-//             Verify SMTP on Vercel: SMTP_HOST must be a server hostname (e.g. mail.ankshaastra.com), not your mailbox email. Use SMTP_USER for Mail@ankshaastra.com, SMTP_PASSWORD or SMTP_PASS, SMTP_PORT, and EMAIL_FROM.
+//             Verify SMTP on Vercel: SMTP_HOST must be a server hostname (e.g. smtp.gmail.com), not your mailbox email. Use SMTP_USER for namaankk@gmail.com, SMTP_PASSWORD or SMTP_PASS, SMTP_PORT, and EMAIL_FROM.
 //           </CardDescription>
 //         </CardHeader>
 //         <CardContent>
@@ -1220,7 +1220,7 @@ export default function EmailModule() {
             Send test email
           </CardTitle>
           <CardDescription>
-            Verify SMTP on Vercel: SMTP_HOST must be a server hostname (e.g. mail.ankshaastra.com), not your mailbox email. Use SMTP_USER for Mail@ankshaastra.com, SMTP_PASSWORD or SMTP_PASS, SMTP_PORT, and EMAIL_FROM.
+            Verify SMTP on Vercel: SMTP_HOST must be a server hostname (e.g. smtp.gmail.com), not your mailbox email. Use SMTP_USER for namaankk@gmail.com, SMTP_PASSWORD or SMTP_PASS, SMTP_PORT, and EMAIL_FROM.
           </CardDescription>
         </CardHeader>
         <CardContent>

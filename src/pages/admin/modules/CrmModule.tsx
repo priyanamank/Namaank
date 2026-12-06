@@ -99,7 +99,7 @@
 //   [key: string]: any;
 // };
 
-// const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // Maps the human-readable dropdown labels above to the actual enum values
 // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -108,7 +108,7 @@
 // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // silently hides every Miracle Baby / Empower customer from the list.
 // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-//   Ankshaastra: "ankshaastra.com",
+//   Namaank: "ankshaastra.com",
 //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 //   Empower: "empower.ankshaastra.com",
 // };
@@ -1029,7 +1029,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -1038,7 +1038,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -1882,7 +1882,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -1891,7 +1891,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -2743,7 +2743,7 @@
 //   [key: string]: any;
 // };
 
-// const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // Maps the human-readable dropdown labels above to the actual enum values
 // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -2752,7 +2752,7 @@
 // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // silently hides every Miracle Baby / Empower customer from the list.
 // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-//   Ankshaastra: "ankshaastra.com",
+//   Namaank: "ankshaastra.com",
 //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 //   Empower: "empower.ankshaastra.com",
 // };
@@ -3610,7 +3610,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -3619,7 +3619,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -4463,7 +4463,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -4472,7 +4472,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -5324,7 +5324,7 @@
 //   [key: string]: any;
 // };
 
-// const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // Maps the human-readable dropdown labels above to the actual enum values
 // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -5333,7 +5333,7 @@
 // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // silently hides every Miracle Baby / Empower customer from the list.
 // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-//   Ankshaastra: "ankshaastra.com",
+//   Namaank: "ankshaastra.com",
 //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 //   Empower: "empower.ankshaastra.com",
 // };
@@ -6191,7 +6191,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -6200,7 +6200,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -7044,7 +7044,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -7053,7 +7053,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -7905,7 +7905,7 @@
 //   [key: string]: any;
 // };
 
-// const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // Maps the human-readable dropdown labels above to the actual enum values
 // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -7914,7 +7914,7 @@
 // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // silently hides every Miracle Baby / Empower customer from the list.
 // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-//   Ankshaastra: "ankshaastra.com",
+//   Namaank: "ankshaastra.com",
 //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 //   Empower: "empower.ankshaastra.com",
 // };
@@ -8771,7 +8771,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -8780,7 +8780,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -9624,7 +9624,7 @@
 // //   [key: string]: any;
 // // };
 
-// // const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// // const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // // Maps the human-readable dropdown labels above to the actual enum values
 // // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -9633,7 +9633,7 @@
 // // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // // silently hides every Miracle Baby / Empower customer from the list.
 // // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-// //   Ankshaastra: "ankshaastra.com",
+// //   Namaank: "ankshaastra.com",
 // //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 // //   Empower: "empower.ankshaastra.com",
 // // };
@@ -10485,7 +10485,7 @@
 //   [key: string]: any;
 // };
 
-// const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+// const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // // Maps the human-readable dropdown labels above to the actual enum values
 // // stored in Supabase's customers.source_website column. The dropdown shows
@@ -10494,7 +10494,7 @@
 // // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // // silently hides every Miracle Baby / Empower customer from the list.
 // const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-//   Ankshaastra: "ankshaastra.com",
+//   Namaank: "ankshaastra.com",
 //   "Miracle Baby": "miraclebaby.ankshaastra.com",
 //   Empower: "empower.ankshaastra.com",
 // };
@@ -11358,7 +11358,7 @@ type RelatedRecord = {
   [key: string]: any;
 };
 
-const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
+const WEBSITE_OPTIONS = ["All", "Namaank", "Miracle Baby", "Empower"];
 
 // Maps the human-readable dropdown labels above to the actual enum values
 // stored in Supabase's customers.source_website column. The dropdown shows
@@ -11367,7 +11367,7 @@ const WEBSITE_OPTIONS = ["All", "Ankshaastra", "Miracle Baby", "Empower"];
 // "Miracle Baby" to "miraclebaby.ankshaastra.com", which never matches and
 // silently hides every Miracle Baby / Empower customer from the list.
 const WEBSITE_FILTER_TO_SOURCE: Record<string, string> = {
-  Ankshaastra: "ankshaastra.com",
+  Namaank: "ankshaastra.com",
   "Miracle Baby": "miraclebaby.ankshaastra.com",
   Empower: "empower.ankshaastra.com",
 };

@@ -287,7 +287,7 @@
 //   }
 // }
 
-// /** "<Selected Name>_Perfect Baby Name_Ankshaastra.pdf" — the name follows the Preference chosen on the form. */
+// /** "<Selected Name>_Perfect Baby Name_Namaank.pdf" — the name follows the Preference chosen on the form. */
 // function buildDownloadFilename(r: BabyReportRow): string {
 //   const clean = (s: string) => s.replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim();
 //   // An option may hold several names separated by "/" — the file name uses only the first one.
@@ -298,7 +298,7 @@
 //   if (r.preference === "option2") name = o2 || o1;
 //   else if (r.preference === "both") name = o1 && o2 ? `${o1} & ${o2}` : o1 || o2;
 //   if (!name) name = clean(r.customer_name) || "Report";
-//   return `${name}_Perfect Baby Name_Ankshaastra.pdf`;
+//   return `${name}_Perfect Baby Name_Namaank.pdf`;
 // }
 
 // /** Supabase object keys: keep letters, digits, spaces and a few safe symbols; everything else becomes "_". */
@@ -512,7 +512,7 @@
 
 //       const blob = perfectBabyNameReportPdfToBlob(bytes);
 //       // Stored under the readable file name so Preview / Print / "Save as" show it too:
-//       //   <report id>/<Selected name>_Perfect Baby Name_Ankshaastra.pdf
+//       //   <report id>/<Selected name>_Perfect Baby Name_Namaank.pdf
 //       const filePath = `${r.report_id}/${storageSafeName(buildDownloadFilename(r))}`;
 //       const { error: uploadError } = await supabase.storage.from(STORAGE_BUCKET).upload(filePath, blob, { contentType: "application/pdf", upsert: true });
 //       if (uploadError) throw uploadError;
@@ -584,7 +584,7 @@
 //     setEmailTo(r.email || "");
 //     setEmailSubject(`Your Perfect Baby Name Report — ${r.report_id}`);
 //     setEmailMessage(
-//       "Namaste, 🙏\n\nPlease find attached the Perfect Baby Name Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+//       "Namaste, 🙏\n\nPlease find attached the Perfect Baby Name Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
 //     );
 //   };
 
@@ -1254,7 +1254,7 @@ async function getCurrentAdminId(): Promise<string | null> {
   }
 }
 
-/** "<Selected Name>_Perfect Baby Name_Ankshaastra.pdf" — the name follows the Preference chosen on the form. */
+/** "<Selected Name>_Perfect Baby Name_Namaank.pdf" — the name follows the Preference chosen on the form. */
 function buildDownloadFilename(r: BabyReportRow): string {
   const clean = (s: string) => s.replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ").trim();
   // An option may hold several names separated by "/" — the file name uses only the first one.
@@ -1265,7 +1265,7 @@ function buildDownloadFilename(r: BabyReportRow): string {
   if (r.preference === "option2") name = o2 || o1;
   else if (r.preference === "both") name = o1 || o2; // "Both": no winner, so the file is named after Option 1 only (no "A & B")
   if (!name) name = clean(r.customer_name) || "Report";
-  return `${name}_Perfect Baby Name_Ankshaastra.pdf`;
+  return `${name}_Perfect Baby Name_Namaank.pdf`;
 }
 
 /** Supabase object keys: keep letters, digits, spaces and a few safe symbols; everything else becomes "_". */
@@ -1479,7 +1479,7 @@ export default function PerfectBabyNameReports() {
 
       const blob = perfectBabyNameReportPdfToBlob(bytes);
       // Stored under the readable file name so Preview / Print / "Save as" show it too:
-      //   <report id>/<Selected name>_Perfect Baby Name_Ankshaastra.pdf
+      //   <report id>/<Selected name>_Perfect Baby Name_Namaank.pdf
       const filePath = `${r.report_id}/${storageSafeName(buildDownloadFilename(r))}`;
       const { error: uploadError } = await supabase.storage.from(STORAGE_BUCKET).upload(filePath, blob, { contentType: "application/pdf", upsert: true });
       if (uploadError) throw uploadError;
@@ -1551,7 +1551,7 @@ export default function PerfectBabyNameReports() {
     setEmailTo(r.email || "");
     setEmailSubject(`Your Perfect Baby Name Report — ${r.report_id}`);
     setEmailMessage(
-      "Namaste, 🙏\n\nPlease find attached the Perfect Baby Name Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nAnkshaastra – Empower Your Name",
+      "Namaste, 🙏\n\nPlease find attached the Perfect Baby Name Report prepared based on the baby's Date of Birth and numerology analysis.\n\nIt shares the recommended name options and what each of them brings to your child's life.\n\nKindly review it at your convenience.\n\nIf you would like the report to be explained over a phone call, you may request the same.\n\nWarm Regards,\nNamaank – Name. Number. Destiny.",
     );
   };
 

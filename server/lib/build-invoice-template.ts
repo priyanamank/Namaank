@@ -1,10 +1,10 @@
 
 
-import { calculateGst, type GstBreakdown } from './gst.js';
+import { calculateGst, GST_ENABLED, type GstBreakdown } from './gst.js';
 import { amountInWordsInr } from './amount-in-words.js';
 import { resolveSacCode, resolveDefaultGstRate } from './invoice-constants.js';
 import { buildGoodsInvoiceData, isGoodsSite } from './goods-invoice.js';
-import { UNKNOWN_STATE_CODE, UNKNOWN_STATE_NAME } from './gst-company-defaults.js';
+import { GST_COMPANY_DEFAULTS, UNKNOWN_STATE_CODE, UNKNOWN_STATE_NAME } from './gst-company-defaults.js';
 import { detectCustomerState } from './gst-state-detection.js';
 import {
   formatPlaceOfSupply,
@@ -39,7 +39,7 @@ function parseStateFromPob(pob?: string): string | undefined {
   return maybeState;
 }
  
-// FIX (per client request 2026-08-02): some booking forms (e.g. Ankshaastra's
+// FIX (per client request 2026-08-02): some booking forms (e.g. Namaank's
 // own "Perfect Baby Name" / numerology forms) never collect a standalone
 // "city" field at all — only a combined "Place of Birth" string like
 // "Gautam Buddha Nagar, Uttar Pradesh, India". Previously city could only
@@ -58,9 +58,9 @@ function parseCityFromPob(pob?: string): string | undefined {
  
 // FIX (website field): the "Website" line on the invoice/email previously
 // always came from a single, shared GST config value — the same for every
-// order regardless of which of the three sites (Ankshaastra, Miracle Baby,
+// order regardless of which of the three sites (Namaank, Miracle Baby,
 // Empower) it came from. It also occasionally rendered raw Markdown link
-// syntax (e.g. "[www.ankshaastra.com](https://www.ankshaastra.com)") because
+// syntax (e.g. "[www.namaank.in](https://www.namaank.in)") because
 // that's literally what was typed into the config field. This helper strips
 // any accidental Markdown link syntax down to plain text, and is used as a
 // safety net regardless of which source (order or config) the website text
@@ -238,7 +238,7 @@ const customerStateName =
   // existed for exactly this (it turns Empower's "namecheck-1" into "Name
   // Check - 1", etc.) but was never actually wired in here. Now it is.
   const serviceTitle = formatServiceDisplayName(order);
-  const siteUrl = (process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://ankshaastra.com').replace(/\/$/, '');
+  const siteUrl = (process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://namaank.in').replace(/\/$/, '');
   const configExtras = resolveGstConfigExtras(gstConfig);
   const billingTexts = resolveGstConfigBillingTexts(gstConfig);
  
@@ -248,8 +248,8 @@ const customerStateName =
  
   // FIX (website field): resolve the displayed website per-ORDER, not from a
   // single shared config value. Priority:
-  //   1. order.source_website (e.g. "miraclebaby.ankshaastra.com",
-  //      "empower.ankshaastra.com", "ankshaastra.com") — this is what the
+  //   1. order.source_website (e.g. "miraclebaby.namaank.in",
+  //      "empower.namaank.in", "namaank.in") — this is what the
   //      customer actually bought through, so it's always correct.
   //   2. gst_config.website_url — used only if the order somehow has no
   //      source_website (legacy/manual rows).
@@ -267,8 +267,8 @@ const customerStateName =
     orderId: order?.id ? String(order.id) : undefined,
     invoiceDate,
     dueDate: invoiceDate,
-    businessName: String(gstConfig?.legal_name || gstConfig?.business_name || 'ANKSHAASTRA OCCULT EXPERTS LLP'),
-    businessGstin: gstConfig?.gstin ? String(gstConfig.gstin) : '09AAFFE7583B1ZD',
+    businessName: String(gstConfig?.legal_name || gstConfig?.business_name || GST_COMPANY_DEFAULTS.legalName),
+    businessGstin: GST_ENABLED ? (gstConfig?.gstin ? String(gstConfig.gstin) : (GST_COMPANY_DEFAULTS.gstin || undefined)) : undefined,
     businessAddress: configExtras.address || undefined,
     businessPhone: configExtras.business_phone || process.env.BUSINESS_PHONE,
     businessEmail: configExtras.business_email || process.env.ADMIN_EMAIL || process.env.INVOICE_ADMIN_EMAIL,
@@ -311,7 +311,7 @@ const customerStateName =
     status: 'PAID',
     amountInWords: amountInWordsInr(gst.grandTotal),
     bankName: gstConfig?.bank_name ? String(gstConfig.bank_name) : undefined,
-    bankAccountHolder: String(gstConfig?.legal_name || gstConfig?.business_name || 'Ankshaastra Occult Experts LLP'),
+    bankAccountHolder: String(gstConfig?.legal_name || gstConfig?.business_name || GST_COMPANY_DEFAULTS.legalName),
     bankAccountNumber: gstConfig?.bank_account ? String(gstConfig.bank_account) : undefined,
     bankIfsc: gstConfig?.bank_ifsc ? String(gstConfig.bank_ifsc) : undefined,
     bankBranch: configExtras.bank_branch,

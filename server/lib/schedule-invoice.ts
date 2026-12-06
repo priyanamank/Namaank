@@ -108,11 +108,11 @@
 
 // // Kisi bhi service ka naam saaf karo:
 // //  - "name-check" / "lucky_mobile_number" -> "Name Check" / "Lucky Mobile Number"
-// //  - "Business Name Correction | Ankshaastra" -> "Business Name Correction"
+// //  - "Business Name Correction | Namaank" -> "Business Name Correction"
 // //  - pehle se saaf naam ("Lucky Mobile Number") jaise ke taise rehte hain
 // function prettifyServiceTitle(raw: string): string {
 //   let t = String(raw || "").trim();
-//   t = t.replace(/\s*[|—–-]\s*Ankshaastra.*$/i, "").trim();
+//   t = t.replace(/\s*[|—–-]\s*Namaank.*$/i, "").trim();
 //   if (!t) return "Service";
 
 //   const override = INVOICE_SUBJECT_OVERRIDES[t.toLowerCase()];
@@ -253,11 +253,11 @@ const INVOICE_SUBJECT_OVERRIDES: Record<string, string> = {
  
 // Kisi bhi service ka naam saaf karo:
 //  - "name-check" / "lucky_mobile_number" -> "Name Check" / "Lucky Mobile Number"
-//  - "Business Name Correction | Ankshaastra" -> "Business Name Correction"
+//  - "Business Name Correction | Namaank" -> "Business Name Correction"
 //  - pehle se saaf naam ("Lucky Mobile Number") jaise ke taise rehte hain
 function prettifyServiceTitle(raw: string): string {
   let t = String(raw || "").trim();
-  t = t.replace(/\s*[|—–-]\s*Ankshaastra.*$/i, "").trim();
+  t = t.replace(/\s*[|—–-]\s*Namaank.*$/i, "").trim();
   if (!t) return "Service";
  
   const override = INVOICE_SUBJECT_OVERRIDES[t.toLowerCase()];

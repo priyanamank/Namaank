@@ -6,7 +6,7 @@
 // /**
 //  * NameCheckReportGenerator.tsx
 //  * -----------------------------------------------------------------------
-//  * Ankshaastra-branded Name Check Report PDF generator.
+//  * Namaank-branded Name Check Report PDF generator.
 //  * -----------------------------------------------------------------------
 //  */
 
@@ -167,12 +167,12 @@
 // }
 
 // const DEFAULT_BRAND: BrandConfig = {
-//   companyName: "Ankshaastra",
-//   tagline: "Empower Your Name",
-//   numerologistName: "Himansshu Agarwal Ji",
-//   email: "support@ankshaastra.com",
+//   companyName: "Namaank",
+//   tagline: "Name. Number. Destiny.",
+//   numerologistName: "Namaank Team",
+//   email: "namaankk@gmail.com",
 //   phone: "+91 98765 43210",
-//   website: "www.ankshaastra.com",
+//   website: "www.namaank.in",
 // };
 
 // function splitName(fullName: string): { first: string; middle: string; last: string } {
@@ -253,7 +253,7 @@
 // const ASSET_PATHS = {
 //   background: "/name-check-assets/background-border.png",
 //   backCoverBackground: "/name-check-assets/background-back-cover.jpeg",
-//   logo: "/name-check-assets/logo-ankshaastra.png",
+//   logo: "/name-check-assets/logo-namaank.png",
 //   loshuGrid: "/name-check-assets/loshu-turtle-grid.png",
 //   starIcon: "/name-check-assets/star-icon.png",
 //   handsPraying: "/name-check-assets/praying-hands.png",
@@ -1084,8 +1084,8 @@
 
 //   let cy = dividerY - 40;
 //   const bodySize = px(45);
-//   const boldPhrase = `Astro-Numerologist ${data.brand.numerologistName}.`;
-//   const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by celebrity ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
+//   const boldPhrase = `${data.brand.numerologistName}.`;
+//   const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by the ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
 
 //   const tokens = buildBoldPhraseTokens(message, boldPhrase);
 //   cy = drawRichWrappedTextCentered(page, tokens, {
@@ -1799,13 +1799,13 @@
 // const PRICING_LINKS: Record<PricingVariant, { left: string | null; right: string | null }> = {
 //   // Name Correction  |  Perfect Baby Name Report
 //   "baby-name": {
-//     left: "https://www.ankshaastra.com/services/name-correction",
-//     right: "https://empower.ankshaastra.com/",
+//     left: "https://www.namaank.in/services/name-correction",
+//     right: "https://namaank.in/services/baby-name",
 //   },
 //   // Name Correction  |  Complete Blueprint
 //   blueprint: {
-//     left: "https://www.ankshaastra.com/services/name-correction",
-//     right: "https://www.ankshaastra.com/services/name-correction",
+//     left: "https://www.namaank.in/services/name-correction",
+//     right: "https://www.namaank.in/services/name-correction",
 //   },
 // };
 
@@ -2016,7 +2016,7 @@
 
 //     drawRoundedRect(page, { x: cx + 12, y: btnY, width: colWidth - 24, height: btnH, radius: btnH / 2, color: COLOR.maroon });
 //     const btnLabel = "CLICK NOW";
-//     addLinkAnnotation(page, "https://www.ankshaastra.com/services/name-correction", {
+//     addLinkAnnotation(page, "https://www.namaank.in/services/name-correction", {
 //   x: cx + 12,
 //   y: btnY,
 //   width: colWidth - 24,
@@ -2028,7 +2028,7 @@
 //   drawFooterPill(page, fonts, data.brand);
 // }
 
-// /** Page 13 — social follow icons, each linking out to the real Ankshaastra profile. */
+// /** Page 13 — social follow icons, each linking out to the real Namaank profile. */
 // function drawConnectPage(page: PDFPage, fonts: Fonts, assets: Assets, data: ResolvedNameCheckReportInput, pageNumber: number, totalPages: number) {
 //   drawPageBackground(page, assets);
 //   const centerX = PAGE_WIDTH / 2;
@@ -2047,10 +2047,10 @@
 //   page.drawText(subtitle, { x: centerX - fonts.sansBold.widthOfTextAtSize(subtitle, subtitleSize) / 2, y: dividerY - subtitleSize - 20, size: subtitleSize, font: fonts.sansBold, color: COLOR.maroonDark });
 
 //   const platforms: { image: PDFImage; url: string }[] = [
-//     { image: assets.socialInstagram, url: "https://www.instagram.com/ankshaastra/" },
-//     { image: assets.socialLinkedin, url: "https://www.linkedin.com/company/ankshaastra/?viewAsMember=true" },
-//     { image: assets.socialYoutube, url: "https://www.youtube.com/@Ankshaastra" },
-//     { image: assets.socialFacebook, url: "https://www.facebook.com/p/Ankshaastra-61561549995939/" },
+//     { image: assets.socialInstagram, url: "https://namaank.in" },
+//     { image: assets.socialLinkedin, url: "https://namaank.in" },
+//     { image: assets.socialYoutube, url: "https://namaank.in" },
+//     { image: assets.socialFacebook, url: "https://namaank.in" },
 //   ];
 //  const colXs = [centerX - 135, centerX + 135];
 
@@ -2393,7 +2393,7 @@
 // // /**
 // //  * NameCheckReportGenerator.tsx
 // //  * -----------------------------------------------------------------------
-// //  * Ankshaastra-branded Name Check Report PDF generator.
+// //  * Namaank-branded Name Check Report PDF generator.
 // //  * -----------------------------------------------------------------------
 // //  */
 
@@ -2434,12 +2434,12 @@
 // // }
 
 // // const DEFAULT_BRAND: BrandConfig = {
-// //   companyName: "Ankshaastra",
-// //   tagline: "Empower Your Name",
-// //   numerologistName: "Himansshu Agarwal Ji",
-// //   email: "support@ankshaastra.com",
+// //   companyName: "Namaank",
+// //   tagline: "Name. Number. Destiny.",
+// //   numerologistName: "Namaank Team",
+// //   email: "namaankk@gmail.com",
 // //   phone: "+91 98765 43210",
-// //   website: "www.ankshaastra.com",
+// //   website: "www.namaank.in",
 // // };
 
 // // function splitName(fullName: string): { first: string; middle: string; last: string } {
@@ -2520,7 +2520,7 @@
 // // const ASSET_PATHS = {
 // //   background: "/name-check-assets/background-border.png",
 // //   backCoverBackground: "/name-check-assets/background-back-cover.jpeg",
-// //   logo: "/name-check-assets/logo-ankshaastra.png",
+// //   logo: "/name-check-assets/logo-namaank.png",
 // //   loshuGrid: "/name-check-assets/loshu-turtle-grid.png",
 // //   starIcon: "/name-check-assets/star-icon.png",
 // //   handsPraying: "/name-check-assets/praying-hands.png",
@@ -3322,8 +3322,8 @@
 
 // //   let cy = dividerY - 40;
 // //   const bodySize = px(45);
-// //   const boldPhrase = `Astro-Numerologist ${data.brand.numerologistName}.`;
-// //   const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by celebrity ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
+// //   const boldPhrase = `${data.brand.numerologistName}.`;
+// //   const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by the ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
 
 // //   const tokens = buildBoldPhraseTokens(message, boldPhrase);
 // //   cy = drawRichWrappedTextCentered(page, tokens, {
@@ -4221,7 +4221,7 @@
 
 // //     drawRoundedRect(page, { x: cx + 12, y: btnY, width: colWidth - 24, height: btnH, radius: btnH / 2, color: COLOR.maroon });
 // //     const btnLabel = "CLICK NOW";
-// //     addLinkAnnotation(page, "https://www.ankshaastra.com/services/name-correction", {
+// //     addLinkAnnotation(page, "https://www.namaank.in/services/name-correction", {
 // //   x: cx + 12,
 // //   y: btnY,
 // //   width: colWidth - 24,
@@ -4233,7 +4233,7 @@
 // //   drawFooterPill(page, fonts, data.brand);
 // // }
 
-// // /** Page 13 — social follow icons, each linking out to the real Ankshaastra profile. */
+// // /** Page 13 — social follow icons, each linking out to the real Namaank profile. */
 // // function drawConnectPage(page: PDFPage, fonts: Fonts, assets: Assets, data: Required<NameCheckReportInput>, pageNumber: number, totalPages: number) {
 // //   drawPageBackground(page, assets);
 // //   const centerX = PAGE_WIDTH / 2;
@@ -4252,10 +4252,10 @@
 // //   page.drawText(subtitle, { x: centerX - fonts.sansBold.widthOfTextAtSize(subtitle, subtitleSize) / 2, y: dividerY - subtitleSize - 20, size: subtitleSize, font: fonts.sansBold, color: COLOR.maroonDark });
 
 // //   const platforms: { image: PDFImage; url: string }[] = [
-// //     { image: assets.socialInstagram, url: "https://www.instagram.com/ankshaastra/" },
-// //     { image: assets.socialLinkedin, url: "https://www.linkedin.com/company/ankshaastra/?viewAsMember=true" },
-// //     { image: assets.socialYoutube, url: "https://www.youtube.com/@Ankshaastra" },
-// //     { image: assets.socialFacebook, url: "https://www.facebook.com/p/Ankshaastra-61561549995939/" },
+// //     { image: assets.socialInstagram, url: "https://namaank.in" },
+// //     { image: assets.socialLinkedin, url: "https://namaank.in" },
+// //     { image: assets.socialYoutube, url: "https://namaank.in" },
+// //     { image: assets.socialFacebook, url: "https://namaank.in" },
 // //   ];
 // //  const colXs = [centerX - 135, centerX + 135];
 
@@ -4591,7 +4591,7 @@
 // /**
 //  * NameCheckReportGenerator.tsx
 //  * -----------------------------------------------------------------------
-//  * Ankshaastra-branded Name Check Report PDF generator.
+//  * Namaank-branded Name Check Report PDF generator.
 //  * -----------------------------------------------------------------------
 //  */
 
@@ -4730,12 +4730,12 @@
 // }
 
 // const DEFAULT_BRAND: BrandConfig = {
-//   companyName: "Ankshaastra",
-//   tagline: "Empower Your Name",
-//   numerologistName: "Himansshu Agarwal Ji",
-//   email: "support@ankshaastra.com",
+//   companyName: "Namaank",
+//   tagline: "Name. Number. Destiny.",
+//   numerologistName: "Namaank Team",
+//   email: "namaankk@gmail.com",
 //   phone: "+91 98765 43210",
-//   website: "www.ankshaastra.com",
+//   website: "www.namaank.in",
 // };
 
 // function splitName(fullName: string): { first: string; middle: string; last: string } {
@@ -4816,7 +4816,7 @@
 // const ASSET_PATHS = {
 //   background: "/name-check-assets/background-border.png",
 //   backCoverBackground: "/name-check-assets/background-back-cover.jpeg",
-//   logo: "/name-check-assets/logo-ankshaastra.png",
+//   logo: "/name-check-assets/logo-namaank.png",
 //   loshuGrid: "/name-check-assets/loshu-turtle-grid.png",
 //   starIcon: "/name-check-assets/star-icon.png",
 //   handsPraying: "/name-check-assets/praying-hands.png",
@@ -5620,8 +5620,8 @@
 
 //   let cy = dividerY - 40;
 //   const bodySize = px(45);
-//   const boldPhrase = `Astro-Numerologist ${data.brand.numerologistName}.`;
-//   const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by celebrity ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
+//   const boldPhrase = `${data.brand.numerologistName}.`;
+//   const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by the ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
 
 //   const tokens = buildBoldPhraseTokens(message, boldPhrase);
 //   cy = drawRichWrappedTextCentered(page, tokens, {
@@ -6515,7 +6515,7 @@
 
 //     drawRoundedRect(page, { x: cx + 12, y: btnY, width: colWidth - 24, height: btnH, radius: btnH / 2, color: COLOR.maroon });
 //     const btnLabel = "CLICK NOW";
-//     addLinkAnnotation(page, "https://www.ankshaastra.com/services/name-correction", {
+//     addLinkAnnotation(page, "https://www.namaank.in/services/name-correction", {
 //   x: cx + 12,
 //   y: btnY,
 //   width: colWidth - 24,
@@ -6527,7 +6527,7 @@
 //   drawFooterPill(page, fonts, data.brand);
 // }
 
-// /** Page 13 — social follow icons, each linking out to the real Ankshaastra profile. */
+// /** Page 13 — social follow icons, each linking out to the real Namaank profile. */
 // function drawConnectPage(page: PDFPage, fonts: Fonts, assets: Assets, data: Required<NameCheckReportInput>, pageNumber: number, totalPages: number) {
 //   drawPageBackground(page, assets);
 //   const centerX = PAGE_WIDTH / 2;
@@ -6546,10 +6546,10 @@
 //   page.drawText(subtitle, { x: centerX - fonts.sansBold.widthOfTextAtSize(subtitle, subtitleSize) / 2, y: dividerY - subtitleSize - 20, size: subtitleSize, font: fonts.sansBold, color: COLOR.maroonDark });
 
 //   const platforms: { image: PDFImage; url: string }[] = [
-//     { image: assets.socialInstagram, url: "https://www.instagram.com/ankshaastra/" },
-//     { image: assets.socialLinkedin, url: "https://www.linkedin.com/company/ankshaastra/?viewAsMember=true" },
-//     { image: assets.socialYoutube, url: "https://www.youtube.com/@Ankshaastra" },
-//     { image: assets.socialFacebook, url: "https://www.facebook.com/p/Ankshaastra-61561549995939/" },
+//     { image: assets.socialInstagram, url: "https://namaank.in" },
+//     { image: assets.socialLinkedin, url: "https://namaank.in" },
+//     { image: assets.socialYoutube, url: "https://namaank.in" },
+//     { image: assets.socialFacebook, url: "https://namaank.in" },
 //   ];
 //  const colXs = [centerX - 135, centerX + 135];
 
@@ -6888,7 +6888,7 @@
 /**
  * NameCheckReportGenerator.tsx
  * -----------------------------------------------------------------------
- * Ankshaastra-branded Name Check Report PDF generator.
+ * Namaank-branded Name Check Report PDF generator.
  * -----------------------------------------------------------------------
  */
 
@@ -7049,12 +7049,12 @@ interface BrandConfig {
 }
 
 const DEFAULT_BRAND: BrandConfig = {
-  companyName: "Ankshaastra",
-  tagline: "Empower Your Name",
-  numerologistName: "Himansshu Agarwal Ji",
-  email: "support@ankshaastra.com",
+  companyName: "Namaank",
+  tagline: "Name. Number. Destiny.",
+  numerologistName: "Namaank Team",
+  email: "namaankk@gmail.com",
   phone: "+91 98765 43210",
-  website: "www.ankshaastra.com",
+  website: "www.namaank.in",
 };
 
 function splitName(fullName: string): { first: string; middle: string; last: string } {
@@ -7135,7 +7135,7 @@ interface Fonts {
 const ASSET_PATHS = {
   background: "/name-check-assets/background-border.png",
   backCoverBackground: "/name-check-assets/background-back-cover.jpeg",
-  logo: "/name-check-assets/logo-ankshaastra.png",
+  logo: "/name-check-assets/logo-namaank.png",
   loshuGrid: "/name-check-assets/loshu-turtle-grid.png",
   starIcon: "/name-check-assets/star-icon.png",
   handsPraying: "/name-check-assets/praying-hands.png",
@@ -7996,8 +7996,8 @@ function drawWelcomePage(page: PDFPage, fonts: Fonts, assets: Assets, data: Reso
 
   let cy = dividerY - 40;
   const bodySize = px(45);
-  const boldPhrase = `Astro-Numerologist ${data.brand.numerologistName}.`;
-  const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by celebrity ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
+  const boldPhrase = `${data.brand.numerologistName}.`;
+  const message = `"This personalised Name Check Report has been prepared after careful analysis of your birth date and current name by the ${boldPhrase} The name analysis is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to identify how the cosmic energies influencing your life align with your current name. Please approach these insights with faith, consistency and pure intention. May this guide illuminate your path towards prosperity, peace and spiritual growth."`;
 
   const tokens = buildBoldPhraseTokens(message, boldPhrase);
   cy = drawRichWrappedTextCentered(page, tokens, {
@@ -8711,13 +8711,13 @@ const PRICING_RIGHT_BUTTON = { x: 953, y: 2181, width: 724, height: 109 };
 const PRICING_LINKS: Record<PricingVariant, { left: string | null; right: string | null }> = {
   // Name Correction  |  Perfect Baby Name Report
   "baby-name": {
-    left: "https://www.ankshaastra.com/services/name-correction",
-    right: "https://empower.ankshaastra.com/",
+    left: "https://www.namaank.in/services/name-correction",
+    right: "https://namaank.in/services/baby-name",
   },
   // Name Correction  |  Complete Blueprint
   blueprint: {
-    left: "https://www.ankshaastra.com/services/name-correction",
-    right: "https://www.ankshaastra.com/services/name-correction",
+    left: "https://www.namaank.in/services/name-correction",
+    right: "https://www.namaank.in/services/name-correction",
   },
 };
 
@@ -8928,7 +8928,7 @@ drawRoundedRect(page, {
 
     drawRoundedRect(page, { x: cx + 12, y: btnY, width: colWidth - 24, height: btnH, radius: btnH / 2, color: COLOR.maroon });
     const btnLabel = "CLICK NOW";
-    addLinkAnnotation(page, "https://www.ankshaastra.com/services/name-correction", {
+    addLinkAnnotation(page, "https://www.namaank.in/services/name-correction", {
   x: cx + 12,
   y: btnY,
   width: colWidth - 24,
@@ -8940,7 +8940,7 @@ drawRoundedRect(page, {
   drawFooterPill(page, fonts, data.brand);
 }
 
-/** Page 13 — social follow icons, each linking out to the real Ankshaastra profile. */
+/** Page 13 — social follow icons, each linking out to the real Namaank profile. */
 function drawConnectPage(page: PDFPage, fonts: Fonts, assets: Assets, data: ResolvedNameCheckReportInput, pageNumber: number, totalPages: number) {
   drawPageBackground(page, assets);
   const centerX = PAGE_WIDTH / 2;
@@ -8959,10 +8959,10 @@ function drawConnectPage(page: PDFPage, fonts: Fonts, assets: Assets, data: Reso
   page.drawText(subtitle, { x: centerX - fonts.sansBold.widthOfTextAtSize(subtitle, subtitleSize) / 2, y: dividerY - subtitleSize - 20, size: subtitleSize, font: fonts.sansBold, color: COLOR.maroonDark });
 
   const platforms: { image: PDFImage; url: string }[] = [
-    { image: assets.socialInstagram, url: "https://www.instagram.com/ankshaastra/" },
-    { image: assets.socialLinkedin, url: "https://www.linkedin.com/company/ankshaastra/?viewAsMember=true" },
-    { image: assets.socialYoutube, url: "https://www.youtube.com/@Ankshaastra" },
-    { image: assets.socialFacebook, url: "https://www.facebook.com/p/Ankshaastra-61561549995939/" },
+    { image: assets.socialInstagram, url: "https://namaank.in" },
+    { image: assets.socialLinkedin, url: "https://namaank.in" },
+    { image: assets.socialYoutube, url: "https://namaank.in" },
+    { image: assets.socialFacebook, url: "https://namaank.in" },
   ];
  const colXs = [centerX - 135, centerX + 135];
 

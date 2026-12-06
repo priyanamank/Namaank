@@ -88,7 +88,7 @@ const BlogPost = () => {
           datePublished: post.date,
           publisher: {
             "@type": "Organization",
-            name: "Ankshaastra",
+            name: "Namaank",
           },
         }}
       />

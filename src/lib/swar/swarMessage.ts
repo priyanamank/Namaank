@@ -30,7 +30,7 @@ export function buildImageCaption(): string {
     "Please let us know if you’d like numerologically aligned names with these alphabets only or if you have any specific name preference. *Once confirmed, will share the name options.*",
     "",
     "*Warm Regards,*",
-    "*Ankshaastra – Empower Your Name*",
+    "*Namaank – Name. Number. Destiny.*",
   ].join("\n");
 }
 
@@ -65,7 +65,7 @@ export function buildDetailMessage(i: DetailInput): string {
     "Please let us know if you’d like numerologically aligned names with these alphabets only and if you have any specific name preference. Once confirmed, will share the name options.",
     "",
     "*Warm Regards,*",
-    "*Ankshaastra – Empower Your Name*",
+    "*Namaank – Name. Number. Destiny.*",
   ].join("\n");
 }
 
@@ -198,6 +198,6 @@ export function buildNamesMessage(names: { name: string; meaning: string }[]): s
     "Please share 4–5 names in priority list, basis which I will share the detailed analysis of these names.",
     "",
     "Regards,",
-    "Ankshaastra-Empower Your Name",
+    "Namaank – Name. Number. Destiny.",
   ].join("\n");
 }

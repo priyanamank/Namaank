@@ -26,7 +26,7 @@ export type ServiceHub = {
 export const callConsultationHub: ServiceHub = {
   id: "call-consultation",
   title: "1:1 Call Consultation",
-  subtitle: "Personal guidance from Himansshu Agarwal Ji over audio or video call.",
+  subtitle: "Personal guidance from our numerology expert over audio or video call.",
   category: "Consultation",
   route: "/consultation",
   canonical: "/consultation",

@@ -363,7 +363,7 @@ export async function generateGoodsInvoicePdf(data: InvoiceTemplateData): Promis
     page.drawImage(logo, { x: XR - lw, y: y - logo.height * s + 10, width: lw, height: logo.height * s });
   }
 
-  text((data.businessName || 'Ankshaastra').slice(0, 52), M, y, 13, bold);
+  text((data.businessName || 'Namaank').slice(0, 52), M, y, 13, bold);
   y -= 14;
   const biz = [
     data.businessGstin ? `GSTIN ${data.businessGstin}   |   State: ${g.supplierState}` : '',

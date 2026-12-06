@@ -36,10 +36,10 @@
 //   return Math.round(n * 100) / 100;
 // }
 
-// // FIX: rows from different sites (Ankshaastra / Empower / Miracle Baby) were
+// // FIX: rows from different sites (Namaank / Empower / Miracle Baby) were
 // // indistinguishable in every export sheet — there was no column identifying
 // // which site an invoice came from, so a client scanning the file had no way
-// // to tell them apart (all invoices just looked like "Ankshaastra" because
+// // to tell them apart (all invoices just looked like "Namaank" because
 // // customer names repeat across sites). This reads the site label off the
 // // invoice row, trying a few likely field names since the exact column name
 // // on `GstrInvoiceRecord` wasn't confirmed — adjust the key list below if the
@@ -239,7 +239,7 @@
 //   // every row is clearly labeled with the site it came from — this was the
 //   // actual cause of the "Empower/Miracle Baby not updating" report: their
 //   // invoices were already in the file, just visually indistinguishable from
-//   // Ankshaastra's rows.
+//   // Namaank's rows.
 //   sheet.addRow([
 //     'Invoice No', 'Website', 'Date', 'Customer', 'GSTIN', 'Category', 'State', 'SAC', 'Service',
 //     'Taxable', 'CGST', 'SGST', 'IGST', 'Total',
@@ -335,10 +335,10 @@ function round2(n: number) {
   return Math.round(n * 100) / 100;
 }
 
-// FIX: rows from different sites (Ankshaastra / Empower / Miracle Baby) were
+// FIX: rows from different sites (Namaank / Empower / Miracle Baby) were
 // indistinguishable in every export sheet — there was no column identifying
 // which site an invoice came from, so a client scanning the file had no way
-// to tell them apart (all invoices just looked like "Ankshaastra" because
+// to tell them apart (all invoices just looked like "Namaank" because
 // customer names repeat across sites). This reads the site label off the
 // invoice row, trying a few likely field names since the exact column name
 // on `GstrInvoiceRecord` wasn't confirmed — adjust the key list below if the
@@ -543,7 +543,7 @@ export async function buildSalesRegisterWorkbook(
   // every row is clearly labeled with the site it came from — this was the
   // actual cause of the "Empower/Miracle Baby not updating" report: their
   // invoices were already in the file, just visually indistinguishable from
-  // Ankshaastra's rows.
+  // Namaank's rows.
   sheet.addRow([
     'Invoice No', 'Order ID', 'Website', 'Date', 'Customer', 'GSTIN', 'Category', 'State', 'SAC', 'Service',
     'Taxable', 'CGST', 'SGST', 'IGST', 'Total',

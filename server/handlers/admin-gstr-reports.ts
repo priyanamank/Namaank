@@ -134,7 +134,7 @@
 //   generatedBy: string,
 // ): GstExportMeta {
 //   return {
-//     companyName: String(config.legal_name || config.business_name || 'ANKSHAASTRA OCCULT EXPERTS LLP'),
+//     companyName: String(config.legal_name || config.business_name || 'Namaank'),
 //     gstin: String(config.gstin || '09AAFFE7583B1ZD'),
 //     filingPeriod: periodLabel,
 //     generatedAt: new Date().toISOString(),

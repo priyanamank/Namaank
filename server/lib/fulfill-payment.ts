@@ -144,11 +144,11 @@
 //   await saveOrderMetadata(orderId, formData);
 
 //   // NOTE (2026-08-08): the Google Sheet sync used to happen here, but that
-//   // meant only Ankshaastra's own checkout (which calls fulfillPayment())
+//   // meant only Namaank's own checkout (which calls fulfillPayment())
 //   // ever reached it — Empower and Miracle Baby have their own separate
 //   // payment-webhook code in their own repos that never called this. Moved
 //   // to invoice-engine.ts's deliverInvoice(), which is the one place all
-//   // three sites' orders actually pass through (Ankshaastra directly, the
+//   // three sites' orders actually pass through (Namaank directly, the
 //   // other two via /api/operations/trigger-invoice), so the Sheet now gets
 //   // every site's data from a single spot instead of needing the same fetch
 //   // call copy-pasted into 3 separate codebases.
@@ -353,11 +353,11 @@ export async function fulfillPayment(input: FulfillPaymentInput): Promise<Fulfil
   await saveOrderMetadata(orderId, formData);
 
   // NOTE (2026-08-08): the Google Sheet sync used to happen here, but that
-  // meant only Ankshaastra's own checkout (which calls fulfillPayment())
+  // meant only Namaank's own checkout (which calls fulfillPayment())
   // ever reached it — Empower and Miracle Baby have their own separate
   // payment-webhook code in their own repos that never called this. Moved
   // to invoice-engine.ts's deliverInvoice(), which is the one place all
-  // three sites' orders actually pass through (Ankshaastra directly, the
+  // three sites' orders actually pass through (Namaank directly, the
   // other two via /api/operations/trigger-invoice), so the Sheet now gets
   // every site's data from a single spot instead of needing the same fetch
   // call copy-pasted into 3 separate codebases.

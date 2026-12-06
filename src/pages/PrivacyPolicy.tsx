@@ -115,7 +115,7 @@ const PrivacyPolicy = () => {
 
             <h2 className="font-display text-xl font-semibold text-foreground mt-8">12. Contact Us</h2>
             <p>For privacy-related questions or concerns:</p>
-            <p className="font-semibold">Ankshaastra Occult Experts LLP</p>
+            <p className="font-semibold">Namaank</p>
             <p>Phone: <a href={brand.phoneHref} className="text-primary hover:underline">{brand.phoneDigits}</a></p>
           </div>
         </div>

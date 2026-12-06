@@ -1,6 +1,6 @@
 // import { useEffect, useState } from "react";
 // import { Link, useSearchParams } from "react-router-dom";
-// import logo from "@/assets/ankshaastra-logo-color-text-transparent-cropped.png";
+// import logo from "@/assets/namank-logo.png";
 // import SEOHead from "@/components/SEOHead";
 // import { CheckCircle2, Mail } from "lucide-react";
 // import { business } from "@/config/business";
@@ -89,8 +89,8 @@
 //         canonical="/thank-you"
 //       />
 //       <header className="flex h-14 items-center justify-center bg-background px-4">
-//         <Link to="/" aria-label="Ankshaastra home">
-//           <img src={logo} alt="Ankshaastra" className="h-9 w-auto max-w-48 object-contain" />
+//         <Link to="/" aria-label="Namaank home">
+//           <img src={logo} alt="Namaank" className="h-9 w-auto max-w-48 object-contain" />
 //         </Link>
 //       </header>
 //       <main className="mx-auto flex min-h-[calc(100dvh-3.5rem)] max-w-lg flex-col justify-center gap-4 px-5 py-5 sm:gap-6 sm:py-10">
@@ -131,7 +131,7 @@
 
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import logo from "@/assets/ankshaastra-logo-color-text-transparent-cropped.png";
+import logo from "@/assets/namank-logo.png";
 import SEOHead from "@/components/SEOHead";
 import { CheckCircle2, Mail } from "lucide-react";
 import { business } from "@/config/business";
@@ -209,8 +209,8 @@ const ThankYou = () => {
         noindex
       />
       <header className="flex h-14 items-center justify-center bg-background px-4">
-        <Link to="/" aria-label="Ankshaastra home">
-          <img src={logo} alt="Ankshaastra" className="h-9 w-auto max-w-48 object-contain" />
+        <Link to="/" aria-label="Namaank home">
+          <img src={logo} alt="Namaank" className="h-9 w-auto max-w-48 object-contain" />
         </Link>
       </header>
       <main className="mx-auto flex min-h-[calc(100dvh-3.5rem)] max-w-lg flex-col justify-center gap-4 px-5 py-5 sm:gap-6 sm:py-10">

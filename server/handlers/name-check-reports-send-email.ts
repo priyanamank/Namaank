@@ -101,9 +101,9 @@ export default async function handler(req: Req, res: Res) {
       subject,
     );
 
-    // Same as the automatic report email: sent from no-reply@ankshaastra.in with a
+    // Same as the automatic report email: sent from namaankk@gmail.com with a
     // hidden BCC copy to the admin mailbox, so it shows up in Zoho (Name Check folder).
-    const bcc = (process.env.NAME_CHECK_BCC || 'himansshu@ankshaastra.in').trim();
+    const bcc = (process.env.NAME_CHECK_BCC || '').trim();
     await sendEmail({
       to,
       bcc: bcc || undefined,

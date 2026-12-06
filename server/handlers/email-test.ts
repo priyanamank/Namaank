@@ -40,17 +40,17 @@ export default async function handler(req: Req, res: Res) {
   const html = wrapEmailLayout(
     `
       <h2 style="color:#d4af37;margin:0 0 16px">Test Email</h2>
-      <p>This is a test message from the Ankshaastra Operations Console.</p>
+      <p>This is a test message from the Namaank Operations Console.</p>
       <p>If you received this email, SMTP delivery is working correctly.</p>
       <p style="font-size:13px;color:#9ca3af">Sent at ${sentAt} (IST) to ${to}</p>
     `,
-    'Ankshaastra SMTP test',
+    'Namaank SMTP test',
   );
 
   try {
     const result = await sendEmail({
       to,
-      subject: 'Ankshaastra — SMTP Test Email',
+      subject: 'Namaank — SMTP Test Email',
       html,
       templateSlug: 'smtp_test',
     });

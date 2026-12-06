@@ -31,7 +31,7 @@ function customerStateCodeFromMetadata(metadata: Record<string, unknown>): strin
  * Matching rule: same email OR same phone (case-insensitive email,
  * whitespace-trimmed) is treated as the same person, regardless of which
  * connected site they originally signed up on. This prevents a customer who
- * orders from Ankshaastra, then later from Miracle Baby or Empower, from
+ * orders from Namaank, then later from Miracle Baby or Empower, from
  * being duplicated into multiple CRM rows.
  *
  * If neither email nor phone is provided (some partner-site payloads omit
@@ -223,7 +223,7 @@ export default async function handler(req: any, res: any) {
   // directly, which only ever gets picked up by the daily cron job queue —
   // there was no attempt to generate the invoice right away. That's the
   // actual reason Empower/Miracle Baby orders coming through this route
-  // never got an automatic invoice, while Ankshaastra's own checkout
+  // never got an automatic invoice, while Namaank's own checkout
   // (which goes through `fulfillPayment()` -> `scheduleInvoiceGeneration()`)
   // always did: that path tries inline generation FIRST and only falls back
   // to the same daily queue if the inline attempt fails. Calling

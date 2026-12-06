@@ -99,7 +99,7 @@
 //     attachments?: SendEmailInput['attachments'];
 //   },
 // ) {
-//   const subject = `Ankshaastra — ${String(vars?.invoice_number ?? vars?.customer_name ?? '')}`.trim();
+//   const subject = `Namaank — ${String(vars?.invoice_number ?? vars?.customer_name ?? '')}`.trim();
 //   const html = `<p>${Object.entries(vars)
 //     .map(([k, v]) => `<strong>${k}:</strong> ${String(v)}`)
 //     .join('<br/>')}</p>`;
@@ -137,7 +137,7 @@ export type SendEmailInput = {
     /** Order/invoice source site; picks the sender profile (e.g. shop.ankshaastra.com). */
   sourceWebsite?: string | null;
   /**
-   * 'noreply' forces the no-reply@ankshaastra.in sender profile (the same one
+   * 'noreply' forces the namaankk@gmail.com sender profile (the same one
    * the Shopify store uses), whatever site the order came from. Used for the
    * automatic Name Check report email.
    */
@@ -232,7 +232,7 @@ export async function sendTemplatedEmail(
     attachments?: SendEmailInput['attachments'];
   },
 ) {
-  const subject = `Ankshaastra — ${String(vars?.invoice_number ?? vars?.customer_name ?? '')}`.trim();
+  const subject = `Namaank — ${String(vars?.invoice_number ?? vars?.customer_name ?? '')}`.trim();
   const html = `<p>${Object.entries(vars)
     .map(([k, v]) => `<strong>${k}:</strong> ${String(v)}`)
     .join('<br/>')}</p>`;

@@ -20,7 +20,7 @@ describe("buildNamesMessage", () => {
       "Please share 4–5 names in priority list, basis which I will share the detailed analysis of these names.",
       "",
       "Regards,",
-      "Ankshaastra-Empower Your Name",
+      "Namaank – Name. Number. Destiny.",
     ].join("\n"));
   });
   it("only adds 'and' to meanings with three or more parts and no 'and'", () => {

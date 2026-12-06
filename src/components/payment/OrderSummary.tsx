@@ -106,7 +106,7 @@ export const OrderSummary = ({
           <span className="text-foreground font-bold text-lg">Total</span>
           {gstInclusive && (!gst || gst === 0) && (
             <span className="block text-[11px] text-muted-foreground">
-              Incl. GST
+              All inclusive
             </span>
           )}
         </div>

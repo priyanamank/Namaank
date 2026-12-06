@@ -1,7 +1,7 @@
 /** Shared report-confirmation policy; hours are in India Standard Time. */
 export const reportConfirmationPolicy = {
   channel: "email",
-  sender: "no-reply@ankshaastra.in",
+  sender: "namaankk@gmail.com",
   checkAfterHours: 1,
   excludedStartHour: 23,
   excludedEndHour: 7,

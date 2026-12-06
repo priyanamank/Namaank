@@ -2,7 +2,7 @@
  * Draws the "Recommended Swar / Name Initials" card (1600 x 1600) on a canvas.
  *
  * - public/swar-bg.jpg (or .png) = ART ONLY (night sky, moon, baby). NO text at all.
- * - public/swar-logo.png = optional Ankshaastra logo (transparent PNG), drawn at the top.
+ * - public/swar-logo.png = optional Namaank logo (transparent PNG), drawn at the top.
  * Title, panel, labels, Swar pill and all values are always drawn by code, so spelling is never wrong.
  * Without swar-bg.png a built-in dark-gold background is used.
  */
@@ -60,7 +60,7 @@ function drawFrame(ctx: CanvasRenderingContext2D, logo?: CanvasImageSource | nul
     const scale = Math.min(520 / w, 120 / h);
     ctx.drawImage(logo, 800 - (w * scale) / 2, 30, w * scale, h * scale);
   } else {
-    ctx.fillStyle = "#fff"; ctx.font = `600 84px ${SERIF}`; ctx.fillText("ankshaastra", 800, 90);
+    ctx.fillStyle = "#fff"; ctx.font = `600 84px ${SERIF}`; ctx.fillText("namaank", 800, 90);
     ctx.fillStyle = GOLD; ctx.font = `500 26px ${SERIF}`; ctx.fillText("E M P O W E R   Y O U R   N A M E", 800, 140);
   }
   ctx.fillStyle = CREAM; ctx.font = `bold 74px ${SERIF}`; ctx.fillText("Recommended Swar/ Name Initials", 800, 248);

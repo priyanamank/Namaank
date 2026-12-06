@@ -1,3 +1,4 @@
+import { GST_ENABLED } from '../gst.js';
 
 
 
@@ -414,7 +415,7 @@ export function renderInvoiceHtml(data: InvoiceTemplateData): string {
 <body>
 <div class="page">
   <div class="top-bar">
-    <div class="tax-title">TAX INVOICE</div>
+    <div class="tax-title">${GST_ENABLED ? 'TAX INVOICE' : 'INVOICE'}</div>
     <div class="page-no">1</div>
   </div>
  
@@ -460,8 +461,8 @@ export function renderInvoiceHtml(data: InvoiceTemplateData): string {
         <th>Item</th>
         <th class="num">Rate / Item</th>
         <th class="num">Qty</th>
-        <th class="num">Taxable Value</th>
-        <th class="num">Tax Amount</th>
+        ${GST_ENABLED ? '<th class="num">Taxable Value</th>' : ''}
+        ${GST_ENABLED ? '<th class="num">Tax Amount</th>' : ''}
         <th class="num">Amount</th>
       </tr>
     </thead>
@@ -470,12 +471,12 @@ export function renderInvoiceHtml(data: InvoiceTemplateData): string {
         <td>1</td>
         <td>
           <strong>${escape(item.description)}</strong><br/>
-          <span style="color:#666;">SAC: ${escape(item.hsnSac || data.sacCode)}</span>
+          ${GST_ENABLED ? `<span style="color:#666;">SAC: ${escape(item.hsnSac || data.sacCode)}</span>` : ''}
         </td>
         <td class="num">₹${fmt(item.unitPrice)}</td>
         <td class="num">${item.quantity} QTY</td>
-        <td class="num">₹${fmt(item.taxableValue)}</td>
-        <td class="num">₹${fmt(item.taxAmount)}<br/><span style="color:#666;">(${taxPercent})</span></td>
+        ${GST_ENABLED ? `<td class="num">₹${fmt(item.taxableValue)}</td>` : ''}
+        ${GST_ENABLED ? `<td class="num">₹${fmt(item.taxAmount)}<br/><span style="color:#666;">(${taxPercent})</span></td>` : ''}
         <td class="num">₹${fmt(item.lineTotal)}</td>
       </tr>
     </tbody>
@@ -485,8 +486,8 @@ export function renderInvoiceHtml(data: InvoiceTemplateData): string {
     <div></div>
     <div class="totals">
       <table>
-        <tr><td>Taxable Amount</td><td class="num">₹${fmt(data.gst.subtotal)}</td></tr>
-        ${taxRows}
+        ${GST_ENABLED ? `<tr><td>Taxable Amount</td><td class="num">₹${fmt(data.gst.subtotal)}</td></tr>` : ''}
+        ${GST_ENABLED ? taxRows : ''}
         <tr><td style="font-weight:700;border-top:1px solid #d9dee7;">Total</td><td class="num" style="font-weight:700;border-top:1px solid #d9dee7;">₹${fmt(data.gst.grandTotal)}</td></tr>
       </table>
       ${data.amountInWords ? `<div style="margin-top:12px;font-size:11px;color:#555;">Total amount (in words): ${escape(data.amountInWords)}</div>` : ''}

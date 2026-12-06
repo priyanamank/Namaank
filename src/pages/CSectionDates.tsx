@@ -332,18 +332,16 @@ const CSectionDates = () => {
         </div>
       </section>
 
-      {/* About Himansshu Agarwal Ji */}
+      {/* About Namaank */}
       <section className="section-padding">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="max-w-3xl mx-auto text-center">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-5">About the Expert</span>
+            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-5">About Namaank</span>
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
-              About <span className="text-gradient-primary">Himansshu Agarwal Ji</span>
+              Guidance you can <span className="text-gradient-primary">understand</span>
             </h2>
             <p className="text-muted-foreground leading-relaxed text-lg">
-              Himansshu Agarwal Ji is a widely recognised Name Correction Expert and Lal Kitab Remedy Specialist, 
-              with over 10 years of dedicated research and practical experience in name vibration patterns, 
-              brand failure case studies, and corrective Lal Kitab remedies.
+              Namaank is a numerology guidance service for names, babies and important dates. We study the details you share and explain what the numbers mean in clear, simple language, so you can decide with confidence.
             </p>
           </motion.div>
         </div>

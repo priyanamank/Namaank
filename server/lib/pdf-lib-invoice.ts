@@ -1,6 +1,7 @@
 
 // import { PDFDocument, StandardFonts, rgb, type PDFPage, type PDFFont } from 'pdf-lib';
 // import { loadInvoiceLogoBytes } from './invoice-logo.js';
+import { GST_ENABLED } from './gst.js';
 // import type { InvoiceTemplateData } from './templates/invoice-html.js';
 
 // function fmt(n: number) {
@@ -76,12 +77,12 @@
 // }
 
 // const MANDATORY_TERMS = [
-//   '1. Services provided by Ankshaastra Occult Experts LLP are digital consultation and advisory services in nature.',
-//   '2. Payment once made is non-refundable and non-transferable unless otherwise stated in writing by Ankshaastra Occult Experts LLP.',
+//   '1. Services provided by Namaank are digital consultation and advisory services in nature.',
+//   '2. Payment once made is non-refundable and non-transferable unless otherwise stated in writing by Namaank.',
 //   '3. Service delivery timelines may vary depending on the nature of the service purchased.',
 //   '4. The company shall not be liable for any indirect, incidental, or consequential losses arising from the use of its services.',
 //   '5. Any dispute relating to services, payments, or invoices shall be subject to the jurisdiction of the competent courts of Uttar Pradesh, India.',
-//   '6. All applicable taxes have been charged in accordance with prevailing GST regulations.',
+//   GST_ENABLED ? '6. All applicable taxes have been charged in accordance with prevailing GST regulations.' : '6. Prices are inclusive of all applicable charges.',
 //   '7. The SAC Code applicable to the services rendered under this invoice is 999799.',
 //   '8. Customers are advised to retain this invoice for future reference and tax-related purposes.',
 //   '9. By making payment, the customer acknowledges acceptance of these terms and conditions.',
@@ -121,7 +122,7 @@
 //     }
 //   }
 
-//   page.drawText('TAX INVOICE', { x: margin, y, size: 20, font: fontBold, color: blue });
+//   page.drawText(GST_ENABLED ? 'TAX INVOICE' : 'INVOICE', { x: margin, y, size: 20, font: fontBold, color: blue });
 //   drawRightText(page, '1', width - margin, y + 4, 10, font, gray);
 //   y -= 28;
 
@@ -137,7 +138,7 @@
 //     });
 //   }
 
-//   page.drawText((data.businessName || 'Ankshaastra').slice(0, 48), { x: margin, y, size: 13, font: fontBold, color: black });
+//   page.drawText((data.businessName || 'Namaank').slice(0, 48), { x: margin, y, size: 13, font: fontBold, color: black });
 //   y -= 14;
 //   const companyLines = [
 //     data.businessGstin ? `GSTIN ${data.businessGstin}` : '',
@@ -225,7 +226,7 @@
 //   const item = data.items[0];
 //   const tableTop = y;
 //   const cols = [margin, margin + 18, margin + 210, margin + 285, margin + 330, margin + 405, margin + 470];
-//   const headers = ['#', 'Item', 'Rate', 'Qty', 'Taxable', 'Tax', 'Amount'];
+//   const headers = GST_ENABLED ? ['#', 'Item', 'Rate', 'Qty', 'Taxable', 'Tax', 'Amount'] : ['#', 'Item', 'Rate', 'Qty', '', '', 'Amount'];
 //   page.drawRectangle({ x: margin, y: tableTop - 14, width: width - margin * 2, height: 16, color: rgb(0.95, 0.96, 0.98) });
 //   headers.forEach((header, index) => {
 //     page.drawText(header, { x: cols[index], y: tableTop - 10, size: 7, font: fontBold, color: black });
@@ -233,7 +234,7 @@
 //   y = tableTop - 28;
 //   page.drawText('1', { x: cols[0], y, size: 8, font, color: black });
 //   page.drawText(sanitizePdfText(item.description).slice(0, 34), { x: cols[1], y: y + 8, size: 8, font: fontBold, color: black });
-//   page.drawText(`SAC: ${item.hsnSac || data.sacCode}`, { x: cols[1], y: y - 4, size: 7, font, color: gray });
+//   if (GST_ENABLED) page.drawText(`SAC: ${item.hsnSac || data.sacCode}`, { x: cols[1], y: y - 4, size: 7, font, color: gray });
 //   drawRightText(page, fmt(item.unitPrice), cols[2] + 40, y, 8, font);
 //   drawRightText(page, `${item.quantity} QTY`, cols[3] + 30, y, 8, font);
 //   drawRightText(page, fmt(item.taxableValue), cols[4] + 45, y, 8, font);
@@ -441,14 +442,14 @@ function splitNumberedClauses(text: string): string[] {
 }
  
 const MANDATORY_TERMS = [
-  '1. Services provided by Ankshaastra Occult Experts LLP are digital consultation and advisory services in nature.',
-  '2. Payment once made is non-refundable and non-transferable unless otherwise stated in writing by Ankshaastra Occult Experts LLP.',
+  '1. Services provided by Namaank are digital consultation and advisory services in nature.',
+  '2. Payment once made is non-refundable and non-transferable unless otherwise stated in writing by Namaank.',
   '3. Service delivery timelines may vary depending on the nature of the service purchased.',
   '4. The company shall not be liable for any indirect, incidental, or consequential losses arising from the use of its services.',
   '5. Any dispute relating to services, payments, or invoices shall be subject to the jurisdiction of the competent courts of Uttar Pradesh, India.',
-  '6. All applicable taxes have been charged in accordance with prevailing GST regulations.',
-  '7. The SAC Code applicable to the services rendered under this invoice is 999799.',
-  '8. Customers are advised to retain this invoice for future reference and tax-related purposes.',
+  GST_ENABLED ? '6. All applicable taxes have been charged in accordance with prevailing GST regulations.' : '6. Prices are inclusive of all applicable charges. No GST has been charged on this invoice.',
+  GST_ENABLED ? '7. The SAC Code applicable to the services rendered under this invoice is 999799.' : '7. This is a computer-generated invoice and does not require a signature.',
+  GST_ENABLED ? '8. Customers are advised to retain this invoice for future reference and tax-related purposes.' : '8. Customers are advised to retain this invoice for future reference.',
   '9. By making payment, the customer acknowledges acceptance of these terms and conditions.',
 ];
  
@@ -486,7 +487,7 @@ export async function generateInvoicePdfWithPdfLib(data: InvoiceTemplateData): P
     }
   }
  
-  page.drawText('TAX INVOICE', { x: margin, y, size: 20, font: fontBold, color: blue });
+  page.drawText(GST_ENABLED ? 'TAX INVOICE' : 'INVOICE', { x: margin, y, size: 20, font: fontBold, color: blue });
   drawRightText(page, '1', width - margin, y + 4, 10, font, gray);
   y -= 28;
  
@@ -502,7 +503,7 @@ export async function generateInvoicePdfWithPdfLib(data: InvoiceTemplateData): P
     });
   }
  
-  page.drawText((data.businessName || 'Ankshaastra').slice(0, 48), { x: margin, y, size: 13, font: fontBold, color: black });
+  page.drawText((data.businessName || 'Namaank').slice(0, 48), { x: margin, y, size: 13, font: fontBold, color: black });
   y -= 14;
   const companyLines = [
     data.businessGstin ? `GSTIN ${data.businessGstin}` : '',
@@ -602,7 +603,7 @@ export async function generateInvoicePdfWithPdfLib(data: InvoiceTemplateData): P
   const item = data.items[0];
   const tableTop = y;
   const cols = [margin, margin + 18, margin + 210, margin + 285, margin + 330, margin + 405, margin + 470];
-  const headers = ['#', 'Item', 'Rate', 'Qty', 'Taxable', 'Tax', 'Amount'];
+  const headers = GST_ENABLED ? ['#', 'Item', 'Rate', 'Qty', 'Taxable', 'Tax', 'Amount'] : ['#', 'Item', 'Rate', 'Qty', '', '', 'Amount'];
   page.drawRectangle({ x: margin, y: tableTop - 14, width: width - margin * 2, height: 16, color: rgb(0.95, 0.96, 0.98) });
   headers.forEach((header, index) => {
     page.drawText(header, { x: cols[index], y: tableTop - 10, size: 7, font: fontBold, color: black });
@@ -610,11 +611,13 @@ export async function generateInvoicePdfWithPdfLib(data: InvoiceTemplateData): P
   y = tableTop - 28;
   page.drawText('1', { x: cols[0], y, size: 8, font, color: black });
   page.drawText(sanitizePdfText(item.description).slice(0, 34), { x: cols[1], y: y + 8, size: 8, font: fontBold, color: black });
-  page.drawText(`SAC: ${item.hsnSac || data.sacCode}`, { x: cols[1], y: y - 4, size: 7, font, color: gray });
+  if (GST_ENABLED) page.drawText(`SAC: ${item.hsnSac || data.sacCode}`, { x: cols[1], y: y - 4, size: 7, font, color: gray });
   drawRightText(page, fmt(item.unitPrice), cols[2] + 40, y, 8, font);
   drawRightText(page, `${item.quantity} QTY`, cols[3] + 30, y, 8, font);
-  drawRightText(page, fmt(item.taxableValue), cols[4] + 45, y, 8, font);
-  drawRightText(page, `${fmt(item.taxAmount)} (${data.gstRate}%)`, cols[5] + 50, y, 8, font);
+  if (GST_ENABLED) {
+    drawRightText(page, fmt(item.taxableValue), cols[4] + 45, y, 8, font);
+    drawRightText(page, `${fmt(item.taxAmount)} (${data.gstRate}%)`, cols[5] + 50, y, 8, font);
+  }
   drawRightText(page, fmt(item.lineTotal), width - margin, y, 8, font);
   y -= 24;
   page.drawLine({ start: { x: margin, y }, end: { x: width - margin, y }, thickness: 1, color: rgb(0.85, 0.87, 0.9) });
@@ -628,8 +631,10 @@ export async function generateInvoicePdfWithPdfLib(data: InvoiceTemplateData): P
     y -= 13;
   };
  
-  drawTotal('Taxable Amount', fmt(data.gst.subtotal));
-  if (data.gst.isIntraState) {
+  if (GST_ENABLED) drawTotal('Taxable Amount', fmt(data.gst.subtotal));
+  if (!GST_ENABLED) {
+    /* no GST: show only the total */
+  } else if (data.gst.isIntraState) {
     drawTotal(`CGST @ ${data.gstRate / 2}%`, fmt(data.gst.cgst));
     drawTotal(`SGST @ ${data.gstRate / 2}%`, fmt(data.gst.sgst));
   } else {

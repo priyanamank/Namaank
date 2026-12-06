@@ -10,7 +10,7 @@
 // import { Button } from "@/components/ui/button";
 // import { Input } from "@/components/ui/input";
 // import { Label } from "@/components/ui/label";
-// import logo from "@/assets/ankshaastra-logo-color-text-transparent-cropped.png";
+// import logo from "@/assets/namank-logo.png";
 // import {
 //   Dialog,
 //   DialogContent,
@@ -607,7 +607,7 @@
 //                 </button>
 //               )}
 //               <div className="flex items-center gap-4">
-//                 <img src={logo} alt="Ankshaastra" className="h-9 w-auto shrink-0" />
+//                 <img src={logo} alt="Namaank" className="h-9 w-auto shrink-0" />
 //                 <div>
 //                   <h1 className="font-display text-2xl md:text-3xl font-bold text-foreground">Operations Console</h1>
 //                   {/* <p className="text-sm text-muted-foreground">Centralized communication, invoicing & automation</p> */}
@@ -842,7 +842,7 @@ import { legacyDatabase } from "@/lib/legacy-database-client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import logo from "@/assets/ankshaastra-logo-color-text-transparent-cropped.png";
+import logo from "@/assets/namank-logo.png";
 import {
   Dialog,
   DialogContent,
@@ -1434,7 +1434,7 @@ const AdminLayout = () => {
                 </button>
               )}
               <div className="flex items-center gap-4">
-                <img src={logo} alt="Ankshaastra" className="h-9 w-auto shrink-0" />
+                <img src={logo} alt="Namaank" className="h-9 w-auto shrink-0" />
                 <div>
                   <h1 className="font-display text-2xl md:text-3xl font-bold text-foreground">Operations Console</h1>
                   {/* <p className="text-sm text-muted-foreground">Centralized communication, invoicing & automation</p> */}

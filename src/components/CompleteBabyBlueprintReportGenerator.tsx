@@ -95,12 +95,12 @@
 // }
 
 // const DEFAULT_BRAND: BrandConfig = {
-//   companyName: "Ankshaastra",
-//   tagline: "Empower Your Name",
-//   numerologistName: "Himansshu Agarwal Ji",
-//   email: "support@ankshaastra.com",
+//   companyName: "Namaank",
+//   tagline: "Name. Number. Destiny.",
+//   numerologistName: "Namaank Team",
+//   email: "namaankk@gmail.com",
 //   phone: "+91 98765 43210",
-//   website: "www.ankshaastra.com",
+//   website: "www.namaank.in",
 // };
 
 // function splitName(fullName: string): { first: string; middle: string; last: string } {
@@ -119,7 +119,7 @@
 
 // /**
 //  * Palette — sampled directly from the client's reference PDF
-//  * (Prashanth_Name_Correction_Report_Ankshaastra.pdf, Canva export).
+//  * (Prashanth_Name_Correction_Report_Namaank.pdf, Canva export).
 //  */
 // const COLOR = {
 //   bg: rgb(0.0275, 0.051, 0.102), // box / pill fill  #070D1A
@@ -149,7 +149,7 @@
 // const FONT_BASE = "/name-check-assets/fonts";
 // const ASSET_PATHS = {
 //   background: `${ASSET_BASE}/background-plain.png`, // plain navy gradient, NO border (border is drawn as a thin vector)
-//   logo: `${ASSET_BASE}/logo-ankshaastra-white-hd.png`, // white/cream logo, as in the reference
+//   logo: `${ASSET_BASE}/logo-namaank-white-hd.png`, // white/cream logo, as in the reference
 //   hands: `${ASSET_BASE}/icon-hands-ref.png`,
 //   lotus: `${ASSET_BASE}/icon-lotus-ref.png`,
 //   star: `${ASSET_BASE}/divider-star.png`, // thin sparkle in the middle of every divider
@@ -188,10 +188,10 @@
 // /* ------------------------------------------------------------------ */
 
 // const SOCIAL_LINKS = {
-//   instagram: "https://www.instagram.com/ankshaastra?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-//   linkedin: "https://www.linkedin.com/company/ankshaastra/?viewAsMember=true",
-//   facebook: "https://www.facebook.com/p/Ankshaastra-61561549995939/",
-//   youtube: "https://www.youtube.com/@Ankshaastra",
+//   instagram: "https://namaank.in",
+//   linkedin: "https://namaank.in",
+//   facebook: "https://namaank.in",
+//   youtube: "https://namaank.in",
 //   review: "https://share.google/RzRonHbVF8Q1lUHc4",
 // };
 // const LINK_REF_W = 924;
@@ -633,8 +633,8 @@
 //   const maxW = 432;
 //   const track = TRACK.body;
 //   const name = data.brand.numerologistName;
-//   const lead = "“This personalized name report has been prepared after careful analysis of your birth date and current name (if any) by celebrity ";
-//   const gold = `Astro-Numerologist ${name}.`;
+//   const lead = "“This personalized name report has been prepared after careful analysis of your birth date and current name (if any) by the ";
+//   const gold = `${name}.`;
 //   const tail = " The new name suggested is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to harmonize the cosmic energies influencing your life.";
 //   // word list with colour, wrapped as plain text
 //   const goldWords = gold.split(/\s+/).length;
@@ -1699,12 +1699,12 @@ interface BrandConfig {
 }
 
 const DEFAULT_BRAND: BrandConfig = {
-  companyName: "Ankshaastra",
-  tagline: "Empower Your Name",
-  numerologistName: "Himansshu Agarwal Ji",
-  email: "support@ankshaastra.com",
+  companyName: "Namaank",
+  tagline: "Name. Number. Destiny.",
+  numerologistName: "Namaank Team",
+  email: "namaankk@gmail.com",
   phone: "+91 98765 43210",
-  website: "www.ankshaastra.com",
+  website: "www.namaank.in",
 };
 
 function splitName(fullName: string): { first: string; middle: string; last: string } {
@@ -1723,7 +1723,7 @@ const T = (fromTop: number) => PAGE_HEIGHT - fromTop;
 
 /**
  * Palette — sampled directly from the client's reference PDF
- * (Prashanth_Name_Correction_Report_Ankshaastra.pdf, Canva export).
+ * (Prashanth_Name_Correction_Report_Namaank.pdf, Canva export).
  */
 const COLOR = {
   bg: rgb(0.0275, 0.051, 0.102), // box / pill fill  #070D1A
@@ -1753,7 +1753,7 @@ const ASSET_BASE = "/name-correction-assets";
 const FONT_BASE = "/name-check-assets/fonts";
 const ASSET_PATHS = {
   background: `${ASSET_BASE}/background-plain.png`, // plain navy gradient, NO border (border is drawn as a thin vector)
-  logo: `${ASSET_BASE}/logo-ankshaastra-white-hd.png`, // white/cream logo, as in the reference
+  logo: `${ASSET_BASE}/logo-namaank-white-hd.png`, // white/cream logo, as in the reference
   hands: `${ASSET_BASE}/icon-hands-ref.png`,
   lotus: `${ASSET_BASE}/icon-lotus-ref.png`,
   star: `${ASSET_BASE}/divider-star.png`, // thin sparkle in the middle of every divider
@@ -1792,10 +1792,10 @@ const staticPagePath = (n: number) => `${STATIC_BASE}/static-p${String(n).padSta
 /* ------------------------------------------------------------------ */
 
 const SOCIAL_LINKS = {
-  instagram: "https://www.instagram.com/ankshaastra?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-  linkedin: "https://www.linkedin.com/company/ankshaastra/?viewAsMember=true",
-  facebook: "https://www.facebook.com/p/Ankshaastra-61561549995939/",
-  youtube: "https://www.youtube.com/@Ankshaastra",
+  instagram: "https://namaank.in",
+  linkedin: "https://namaank.in",
+  facebook: "https://namaank.in",
+  youtube: "https://namaank.in",
   review: "https://share.google/RzRonHbVF8Q1lUHc4",
 };
 const LINK_REF_W = 924;
@@ -2237,8 +2237,8 @@ function drawWelcomePage(page: PDFPage, fonts: Fonts, assets: Assets, data: Reso
   const maxW = 432;
   const track = TRACK.body;
   const name = data.brand.numerologistName;
-  const lead = "“This personalized name report has been prepared after careful analysis of your birth date and current name (if any) by celebrity ";
-  const gold = `Astro-Numerologist ${name}.`;
+  const lead = "“This personalized name report has been prepared after careful analysis of your birth date and current name (if any) by the ";
+  const gold = `${name}.`;
   const tail = " The new name suggested is rooted in the approach of Chaldean Numerology and the Loshu Grid. The purpose of this report is to harmonize the cosmic energies influencing your life.";
   // word list with colour, wrapped as plain text
   const goldWords = gold.split(/\s+/).length;

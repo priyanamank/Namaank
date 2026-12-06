@@ -9,7 +9,7 @@ const LOGO_FILE_CANDIDATES = [
 ];
 
 export function getInvoiceLogoUrl(): string {
-  const siteUrl = (process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://ankshaastra.com').replace(/\/$/, '');
+  const siteUrl = (process.env.SITE_URL || process.env.NEXT_PUBLIC_SITE_URL || 'https://namaank.in').replace(/\/$/, '');
   return `${siteUrl}${LOGO_PUBLIC_PATH}`;
 }
 

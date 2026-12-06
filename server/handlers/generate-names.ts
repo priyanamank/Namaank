@@ -23,7 +23,7 @@
 // const BUDGET_MS = 45_000;
 // const WANT = 12;
 
-// const SYSTEM = `You are India's premium Chaldean Numerology Naming Expert working for "Ankshaastra".
+// const SYSTEM = `You are India's premium Chaldean Numerology Naming Expert working for "Namaank".
 // Generate premium, modern, trendy, short, easy-to-pronounce Hindu baby names (WhatsApp-friendly, influencer/celebrity style). Never outdated names.
 
 // SPELLING RULE (very important): you may only REPEAT letters that already exist inside the original name. Never add new letters.
@@ -210,7 +210,7 @@ const POOL = 40; // real names asked from the AI per call
  * The AI only picks good REAL names. The numerology spelling and the arithmetic are done by code
  * (spellingVariants + the Chaldean check), so the AI never has to invent odd words to hit a number.
  */
-const SYSTEM = `You are a premium Indian baby-naming expert working for "Ankshaastra".
+const SYSTEM = `You are a premium Indian baby-naming expert working for "Namaank".
 Suggest REAL, authentic baby names that urban Indian parents are actually choosing today (2026): modern, fresh, short (2-3 syllables preferred), easy to say and spell, with a clear positive meaning.
 
 STRICT QUALITY RULES:

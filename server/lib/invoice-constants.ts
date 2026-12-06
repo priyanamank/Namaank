@@ -1,4 +1,5 @@
 import { GST_COMPANY_DEFAULTS } from './gst-company-defaults.js';
+import { GST_ENABLED } from './gst.js';
 
 /** Default SAC for online services / digital reports / consultation (overridden by gst_config). */
 export const DEFAULT_SAC_CODE = GST_COMPANY_DEFAULTS.defaultSacCode;
@@ -10,6 +11,7 @@ export function resolveSacCode(gstConfig?: { default_sac_code?: string | null } 
 }
 
 export function resolveDefaultGstRate(gstConfig?: { default_gst_rate?: number | null } | null): number {
+  if (!GST_ENABLED) return 0;
   const rate = Number(gstConfig?.default_gst_rate ?? GST_COMPANY_DEFAULTS.defaultGstRate);
   return Number.isFinite(rate) ? rate : GST_COMPANY_DEFAULTS.defaultGstRate;
 }

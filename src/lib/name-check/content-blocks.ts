@@ -2,7 +2,7 @@
 /**
  * CONTENT BLOCKS
  * Exact wording transcribed from the client's "Name Check Output" reference
- * doc (Himansshu Agarwal, Ankshaastra). Each block is 3 paragraphs, in the
+ * doc (Namaank reference). Each block is 3 paragraphs, in the
  * same order as the source doc. Do NOT paraphrase/edit these — the client
  * wrote this copy specifically to be used verbatim in the PDF.
  *

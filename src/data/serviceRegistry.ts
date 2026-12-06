@@ -16,7 +16,7 @@ const hubListings: CatalogListingItem[] = [
   {
     id: "call-consultation",
     title: "1:1 Call Consultation",
-    description: "Structured personal consultation with Himansshu Agarwal Ji over audio or video call.",
+    description: "Structured personal consultation with our numerology expert over audio or video call.",
     category: "Consultation",
     price: pricing.audioCall.min45,
     route: "/consultation",

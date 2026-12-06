@@ -1,6 +1,6 @@
 /**
  * COMPOUND NUMBER REFERENCE TABLE
- * Source: Ankshaastra "Name Check Output" reference doc (Himansshu Agarwal).
+ * Source: Namaank "Name Check Output" reference doc.
  *
  * The Full Name Compound Number (raw, un-reduced Chaldean sum of the full
  * name) is looked up here to find its tier. Table only goes up to 100 —

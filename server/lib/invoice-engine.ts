@@ -49,9 +49,9 @@
 // // never shows raw "[www.x.com](https://www.x.com)" text regardless of what
 // // was typed into a config field somewhere upstream.
 // function cleanWebsiteText(text?: string | null): string {
-//   if (!text) return 'ankshaastra.com';
+//   if (!text) return 'namaank.in';
 //   const withoutMarkdown = String(text).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
-//   return withoutMarkdown.replace(/^https?:\/\//, '').replace(/\/$/, '').trim() || 'ankshaastra.com';
+//   return withoutMarkdown.replace(/^https?:\/\//, '').replace(/\/$/, '').trim() || 'namaank.in';
 // }
  
 // export async function upsertCustomerFromOrder(order: Record<string, unknown>) {
@@ -416,7 +416,7 @@
 //   }
  
 //   const invoiceId = reserved.id as string;
-//   const qrPayload = `upi://pay?pa=${gstConfig?.upi_id || 'ankshaastra@upi'}&am=${gst.grandTotal}&tn=${invoiceNumber}`;
+//   const qrPayload = `upi://pay?pa=${gstConfig?.upi_id || ''}&am=${gst.grandTotal}&tn=${invoiceNumber}`;
  
 //   let qrCodeDataUrl: string | undefined;
 //   const tQr = Date.now();
@@ -503,7 +503,7 @@
 //   'https://script.google.com/macros/s/AKfycbyhmp4MP7urN_PcRpaLYq1KCX137s-qtGIMvMaHO5AyKf2bIQeVpF-pYW1DZRggxzXWcA/exec';
  
 // // Pushes a row to the shared Google Sheet — works for ALL THREE sites
-// // (Ankshaastra, Empower, Miracle Baby) since it's called from
+// // (Namaank, Empower, Miracle Baby) since it's called from
 // // deliverInvoice() below, the one place every site's order eventually
 // // passes through, rather than from each site's own checkout code. Same
 // // best-effort/non-blocking philosophy as everything else here: logs and
@@ -589,7 +589,7 @@
 //   // working routing logic here, into the code that actually runs.
 //   const website = String(invoice.source_website || order.source_website || '').toLowerCase();
  
-//   let adminEmail = process.env.ANKSHAASTRA_ADMIN_EMAIL || process.env.ADMIN_EMAIL || '';
+//   let adminEmail = process.env.ANKSHAASTRA_ADMIN_EMAIL || process.env.ADMIN_EMAIL || 'namaankk@gmail.com';
  
 //   if (website.includes('miracle')) {
 //     adminEmail = process.env.MIRACLE_ADMIN_EMAIL || adminEmail;
@@ -840,9 +840,9 @@ function recordTiming(key: string, ms: number) {
 // never shows raw "[www.x.com](https://www.x.com)" text regardless of what
 // was typed into a config field somewhere upstream.
 function cleanWebsiteText(text?: string | null): string {
-  if (!text) return 'ankshaastra.com';
+  if (!text) return 'namaank.in';
   const withoutMarkdown = String(text).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
-  return withoutMarkdown.replace(/^https?:\/\//, '').replace(/\/$/, '').trim() || 'ankshaastra.com';
+  return withoutMarkdown.replace(/^https?:\/\//, '').replace(/\/$/, '').trim() || 'namaank.in';
 }
  
 export async function upsertCustomerFromOrder(order: Record<string, unknown>) {
@@ -1230,11 +1230,13 @@ export async function generateInvoiceForOrder(input: GenerateInvoiceInput) {
   }
  
   const invoiceId = reserved.id as string;
-  const qrPayload = `upi://pay?pa=${gstConfig?.upi_id || 'ankshaastra@upi'}&am=${gst.grandTotal}&tn=${invoiceNumber}`;
+  const upiId = String(gstConfig?.upi_id || process.env.UPI_ID || '').trim();
+  const qrPayload = upiId ? `upi://pay?pa=${upiId}&am=${gst.grandTotal}&tn=${invoiceNumber}` : '';
  
   let qrCodeDataUrl: string | undefined;
   const tQr = Date.now();
   try {
+    if (!qrPayload) throw new Error('no UPI id configured');
     const QRCode = await import('qrcode');
     qrCodeDataUrl = await QRCode.toDataURL(qrPayload, {
       margin: 1,
@@ -1317,7 +1319,7 @@ const GOOGLE_SHEET_WEBHOOK =
   'https://script.google.com/macros/s/AKfycbyhmp4MP7urN_PcRpaLYq1KCX137s-qtGIMvMaHO5AyKf2bIQeVpF-pYW1DZRggxzXWcA/exec';
  
 // Pushes a row to the shared Google Sheet — works for ALL THREE sites
-// (Ankshaastra, Empower, Miracle Baby) since it's called from
+// (Namaank, Empower, Miracle Baby) since it's called from
 // deliverInvoice() below, the one place every site's order eventually
 // passes through, rather than from each site's own checkout code. Same
 // best-effort/non-blocking philosophy as everything else here: logs and
@@ -1403,7 +1405,7 @@ export async function deliverInvoice(invoiceId: string, opts?: { force?: boolean
   // working routing logic here, into the code that actually runs.
   const website = String(invoice.source_website || order.source_website || '').toLowerCase();
  
-  let adminEmail = process.env.ANKSHAASTRA_ADMIN_EMAIL || process.env.ADMIN_EMAIL || '';
+  let adminEmail = process.env.ANKSHAASTRA_ADMIN_EMAIL || process.env.ADMIN_EMAIL || 'namaankk@gmail.com';
  
   if (website.includes('miracle')) {
     adminEmail = process.env.MIRACLE_ADMIN_EMAIL || adminEmail;
@@ -1469,7 +1471,7 @@ export async function deliverInvoice(invoiceId: string, opts?: { force?: boolean
         thankYouMessage,
       }),
       emailSubject,
-      'Ankshaastra Occult Experts LLP',
+      'Namaank',
       emailFooterWebsite,
     );
  
@@ -1514,7 +1516,7 @@ export async function deliverInvoice(invoiceId: string, opts?: { force?: boolean
       <p style="margin-top:16px;">Invoice PDF is attached.</p>
     `,
       `New order: ${serviceTitle}`,
-      'Ankshaastra Occult Experts LLP',
+      'Namaank',
       emailFooterWebsite,
     );
  

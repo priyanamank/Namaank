@@ -57,7 +57,7 @@
 //     <p style="margin:0 0 16px;padding:10px 14px;background:#ecfdf3;border:1px solid #bbf7d0;border-radius:8px;color:#166534;font-weight:700;">✓ Amount Paid</p>
 //     ${input.orderDetailsHtml || ''}
 //     ${input.downloadLinkHtml || ''}
-//     <p style="margin-top:20px;">${input.thankYouMessage ? escapeHtml(input.thankYouMessage).replace(/\r?\n/g, '<br/>') : 'Thank you for choosing Ankshaastra Occult Experts LLP.'}</p>
+//     <p style="margin-top:20px;">${input.thankYouMessage ? escapeHtml(input.thankYouMessage).replace(/\r?\n/g, '<br/>') : 'Thank you for choosing Namaank.'}</p>
 //   `;
 // }
 
@@ -98,6 +98,6 @@ export function buildInvoicePaymentEmailHtml(input: {
     <p style="margin:0 0 16px;">Thank you for your payment for <strong>${escapeHtml(input.serviceTitle)}</strong>. Your invoice <strong>${escapeHtml(input.invoiceNumber)}</strong> is attached with this email.</p>
     ${input.orderDetailsHtml || ''}
     ${input.downloadLinkHtml || ''}
-    <p style="margin-top:20px;">${input.thankYouMessage ? escapeHtml(input.thankYouMessage).replace(/\r?\n/g, '<br/>') : 'Thank you for choosing Ankshaastra Occult Experts LLP.'}</p>
+    <p style="margin-top:20px;">${input.thankYouMessage ? escapeHtml(input.thankYouMessage).replace(/\r?\n/g, '<br/>') : 'Thank you for choosing Namaank.'}</p>
   `;
 }

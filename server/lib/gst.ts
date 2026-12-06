@@ -23,7 +23,17 @@ export function normalizeStateCode(code?: string | number | null): string | unde
   return padded === "00" ? undefined : padded;
 }
 
+/**
+ * GST is OFF by default (Namaank is not GST-registered). Set GST_ENABLED=true in the
+ * environment only if/when a GSTIN is obtained: invoices then show GST again.
+ */
+export const GST_ENABLED = String(process.env.GST_ENABLED ?? "").trim().toLowerCase() === "true";
+
 export function calculateGst(input: GstInput): GstBreakdown {
+  if (!GST_ENABLED) {
+    const total = round2(input.amount);
+    return { subtotal: total, gstTotal: 0, cgst: 0, sgst: 0, igst: 0, grandTotal: total, isIntraState: true };
+  }
   const rate = input.gstRate ?? 18;
   const isInclusive = input.isGstInclusive ?? true;
   const businessState = input.businessStateCode ?? "09";

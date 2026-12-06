@@ -440,14 +440,14 @@ export function ExtendedPaymentFields({
         <GenderRadio control={control} />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <FormField control={control} name="brandName" render={({ field }) => (
-            <FormItem><FormLabel>Business Brand Name *</FormLabel><FormControl><Input placeholder="Ankshaastra" {...field} /></FormControl><FormMessage /></FormItem>
+            <FormItem><FormLabel>Business Brand Name *</FormLabel><FormControl><Input placeholder="Namaank" {...field} /></FormControl><FormMessage /></FormItem>
           )} />
           <FormField control={control} name="legalName" render={({ field }) => (
             <FormItem><FormLabel>Business Legal Name *</FormLabel><FormControl><Input {...field} /></FormControl><FormMessage /></FormItem>
           )} />
         </div>
         <FormField control={control} name="tagline" render={({ field }) => (
-          <FormItem><FormLabel>Business Tagline</FormLabel><FormControl><Input placeholder="Empower Your Name" {...field} /></FormControl><FormMessage /></FormItem>
+          <FormItem><FormLabel>Business Tagline</FormLabel><FormControl><Input placeholder="Name. Number. Destiny." {...field} /></FormControl><FormMessage /></FormItem>
         )} />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <FormField control={control} name="industry" render={({ field }) => (

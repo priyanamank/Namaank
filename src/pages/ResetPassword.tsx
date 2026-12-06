@@ -63,7 +63,7 @@ const ResetPassword = () => {
         <div className="w-full max-w-md">
           <Link to="/" className="flex items-center justify-center gap-2 mb-6 text-primary hover:opacity-80">
             <Sparkles className="w-5 h-5" />
-            <span className="font-display text-2xl font-bold">Ankshaastra</span>
+            <span className="font-display text-2xl font-bold">Namaank</span>
           </Link>
           <Card className="border-border/60 shadow-xl">
             <CardHeader className="text-center">

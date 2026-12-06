@@ -94,12 +94,12 @@
 //  * Mirrors name-check-reports-send-email.ts: emails the generated Perfect Baby
 //  * Name Report PDF (public Storage URL saved on the row as pdf_url).
 //  */
-// /** Same rule as the admin download: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" (Option 2 if Option 1 is NA). */
+// /** Same rule as the admin download: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" (Option 2 if Option 1 is NA). */
 // function pdfFileName(report: { report_id: string; option1_name?: string | null; option2_name?: string | null; customer_name?: string | null }): string {
 //   const isNa = (s?: string | null) => !s || /^(n\/?a|n\.a\.?|none|nil|[-–—])$/i.test(s.trim());
 //   const base = ([report.option1_name, report.option2_name].find((n) => !isNa(n)) || report.customer_name || report.report_id)
 //     .replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').trim() || report.report_id;
-//   return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+//   return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 // }
 
 // export default async function handler(req: Req, res: Res) {
@@ -254,14 +254,14 @@ type Res = {
  * Mirrors name-check-reports-send-email.ts: emails the generated Perfect Baby
  * Name Report PDF (public Storage URL saved on the row as pdf_url).
  */
-/** Same rule as the admin download: "<Option 1 name>_Complete Baby Blueprint_Ankshaastra.pdf" (Option 2 if Option 1 is NA). */
+/** Same rule as the admin download: "<Option 1 name>_Complete Baby Blueprint_Namaank.pdf" (Option 2 if Option 1 is NA). */
 function pdfFileName(report: { report_id: string; option1_name?: string | null; option2_name?: string | null; customer_name?: string | null }): string {
   const isNa = (s?: string | null) => !s || /^(n\/?a|n\.a\.?|none|nil|[-–—])$/i.test(s.trim());
   // An option may hold several names separated by "/" — the file name uses only the first one.
   const picked = [report.option1_name, report.option2_name].find((n) => !isNa(n)) || report.customer_name || report.report_id;
   const base = (picked.split(/[\/|;,]/)[0] ?? '')
     .replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').trim() || report.report_id;
-  return `${base}_Complete Baby Blueprint_Ankshaastra.pdf`;
+  return `${base}_Complete Baby Blueprint_Namaank.pdf`;
 }
 
 export default async function handler(req: Req, res: Res) {

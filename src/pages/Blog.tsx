@@ -29,7 +29,7 @@ const Blog = () => {
     <Layout>
       <SEOHead
         title="Blog & Insights"
-        description="Read expert articles on numerology, name correction, Lal Kitab remedies, Vastu tips, and spiritual guidance by Himansshu Agarwal."
+        description="Read articles on numerology, name correction and baby names from the Namaank team."
         canonical="/blog"
       />
 
@@ -54,7 +54,7 @@ const Blog = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mx-auto"
           >
-            Explore articles on numerology, name correction, and spiritual guidance by Himansshu Agarwal Ji.
+            Explore articles on numerology, name correction and baby names from the Namaank team.
           </motion.p>
         </div>
       </section>

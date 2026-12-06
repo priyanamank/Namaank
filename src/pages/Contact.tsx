@@ -102,9 +102,9 @@ const ContactPage = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "contact@ankshaastra.com",
+      value: "namaankk@gmail.com",
       description: "We reply within 24 hours",
-      action: "mailto:contact@ankshaastra.com",
+      action: "mailto:namaankk@gmail.com",
     },
     {
       icon: MapPin,

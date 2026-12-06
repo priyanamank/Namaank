@@ -50,7 +50,7 @@
 
 //   return (
 //     <Layout>
-//       <SEOHead title={title} description={`${title} — Ankshaastra numerology services`} />
+//       <SEOHead title={title} description={`${title} — Namaank numerology services`} />
 //       <section className="relative py-16 md:py-24 bg-gradient-to-b from-primary/10 via-background to-background">
 //         <div className="container mx-auto px-4 text-center max-w-3xl animate-pulse">
 //           <div className="h-4 w-24 bg-muted rounded mx-auto mb-4" />
@@ -306,7 +306,7 @@ function ServicePageSkeleton({ slug }: { slug: string }) {
 
   return (
     <Layout>
-      <SEOHead title={title} description={`${title} — Ankshaastra numerology services`} />
+      <SEOHead title={title} description={`${title} — Namaank numerology services`} />
       <section className="relative py-16 md:py-24 bg-gradient-to-b from-primary/10 via-background to-background">
         <div className="container mx-auto px-4 text-center max-w-3xl animate-pulse">
           <div className="h-4 w-24 bg-muted rounded mx-auto mb-4" />
