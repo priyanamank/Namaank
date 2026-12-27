@@ -3,7 +3,7 @@ import hindustan from "@/assets/press-hindustan-bytes.webp";
 import dailyhunt from "@/assets/press-dailyhunt.webp";
 import inc91 from "@/assets/press-inc91.webp";
 
-const claims = ["10+ YEARS EXPERIENCE", "CELEBRITY ASTRO-NUMEROLOGIST", "48K GLOBAL CONSULTATIONS", "99% SATISFACTION", "WIDE MEDIA COVERAGE", "4.9 STAR AVERAGE RATING"];
+const claims = ["10+ YEARS EXPERIENCE",  "48K GLOBAL CONSULTATIONS", "99% SATISFACTION", "WIDE MEDIA COVERAGE", "4.9 STAR AVERAGE RATING"];
 const logos = [{ name: "Hindustan Bytes", image: hindustan }, { name: "Unseen Times", image: unseen }, { name: "INC91", image: inc91 }, { name: "Dailyhunt", image: dailyhunt }];
 
 export default function NameReportMarquee({ media = false }: { media?: boolean }) {
