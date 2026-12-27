@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown, User, LogOut, ShieldCheck, LayoutDashboard, ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logo from "@/assets/namank-logo-white.png";
+import logo from "@/assets/namank-logo.png";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import {
@@ -58,7 +58,7 @@ function NavDropdown({
         type="button"
         onClick={() => (isOpen ? onClose() : onOpen())}
         className={`flex items-center gap-1 px-3 py-2 text-sm font-medium rounded-lg transition-all whitespace-nowrap ${
-          isActive ? "bg-amber/20 text-cream-light" : "text-cream-light/85 hover:text-cream-light hover:bg-amber/15"
+          isActive ? "bg-muted text-primary" : "text-foreground hover:text-primary hover:bg-muted"
         }`}
       >
         {config.name}
@@ -150,7 +150,7 @@ const Navbar = () => {
   const isDropdownActive = (prefix: string) => location.pathname.startsWith(prefix);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 w-full bg-secondary border-b border-amber/20 shadow-sm" style={{ isolation: "isolate" }}>
+    <header className="fixed top-0 left-0 right-0 z-50 w-full bg-cream-light border-b border-border shadow-sm" style={{ isolation: "isolate" }}>
       <nav className="w-full px-4 lg:px-6">
         <div className="flex items-center justify-between h-16 lg:h-[4.25rem] max-w-[1920px] mx-auto gap-4">
           <Link to="/" className="flex-shrink-0 flex items-center">
@@ -179,7 +179,7 @@ const Navbar = () => {
                     href={link.path}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 text-sm font-medium rounded-lg text-cream-light/85 hover:text-cream-light hover:bg-amber/15 transition-all whitespace-nowrap"
+                    className="px-3 py-2 text-sm font-medium rounded-lg text-foreground hover:text-primary hover:bg-muted transition-all whitespace-nowrap"
                   >
                     {link.name}
                   </a>
@@ -191,7 +191,7 @@ const Navbar = () => {
                   key={link.path}
                   to={link.path}
                   className={`px-3 py-2 text-sm font-medium rounded-lg transition-all whitespace-nowrap ${
-                    location.pathname === link.path ? "bg-amber text-secondary font-semibold" : "text-cream-light/85 hover:text-cream-light hover:bg-amber/15"
+                    location.pathname === link.path ? "bg-amber text-secondary font-semibold" : "text-foreground hover:text-primary hover:bg-muted"
                   }`}
                 >
                   {link.name}
@@ -204,7 +204,7 @@ const Navbar = () => {
             {user ? (
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
-                  <button className="hidden md:inline-flex items-center gap-2 px-3 py-2 rounded-full bg-amber/20 border border-cream-light/40 text-cream-light text-sm font-medium hover:bg-amber/30 transition-all">
+                  <button className="hidden md:inline-flex items-center gap-2 px-3 py-2 rounded-full bg-muted border border-border text-primary text-sm font-medium hover:bg-amber/30 transition-all">
                     <User className="w-4 h-4" />
                     <span className="max-w-[100px] truncate">{user.email?.split("@")[0]}</span>
                     {role === "admin" && <ShieldCheck className="w-3.5 h-3.5 text-amber" />}
@@ -228,7 +228,7 @@ const Navbar = () => {
                 </DropdownMenuContent>
               </DropdownMenu>
             ) : (
-              <Button asChild size="sm" variant="outline" className="hidden md:inline-flex rounded-full border-cream-light/70 bg-transparent text-cream-light hover:bg-cream-light/10 hover:text-cream-light">
+              <Button asChild size="sm" variant="outline" className="hidden md:inline-flex rounded-full border-primary/40 bg-transparent text-primary hover:bg-muted hover:text-primary">
                 <Link to="/auth">Sign In</Link>
               </Button>
             )}
@@ -238,7 +238,7 @@ const Navbar = () => {
 
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="xl:hidden p-2 text-cream-light hover:text-amber transition-colors"
+              className="xl:hidden p-2 text-primary hover:text-primary/70 transition-colors"
               aria-label="Toggle menu"
             >
               {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
