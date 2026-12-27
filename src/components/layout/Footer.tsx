@@ -45,7 +45,7 @@ const socials = [
 const Footer = () => {
   const year = new Date().getFullYear();
   return (
-    <footer className="bg-gradient-to-br from-[#241B6B] via-[#2D2380] to-[#3A2A8F] text-white/85">
+    <footer className="bg-gradient-to-br from-[#170B33] via-[#22104A] to-[#170B33] border-t-2 border-accent text-white/85">
       <div className="section-container pt-12 pb-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1.3fr]">
           <div>
