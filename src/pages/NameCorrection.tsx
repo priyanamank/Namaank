@@ -1,10 +1,10 @@
+import PageBanner from "@/components/layout/PageBanner";
 import { Suspense, lazy, useState } from "react";
 import { Plus, Minus, ArrowRight } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 import SEOHead from "@/components/SEOHead";
 import { Button } from "@/components/ui/button";
 import NameReportPackages from "@/components/services/NameReportPackages";
-import NameReportTrust from "@/components/services/NameReportTrust";
 import NameReportExpert from "@/components/services/NameReportExpert";
 import NameReportInside from "@/components/services/NameReportInside";
 import NameReportPhilosophy from "@/components/services/NameReportPhilosophy";
@@ -15,8 +15,6 @@ const PaymentPage = lazy(() => import("@/pages/Payment"));
 import { nameCorrectionPackages } from "@/data/serviceCatalog";
 import { nameReportOffers } from "@/data/nameReportOffers";
 import { formatINR } from "@/config/pricing";
-import heroDesktop from "@/assets/name-check-desktop-restored.webp";
-import heroMobile from "@/assets/name-check-mobile-restored.webp";
 
 const faqs = [
   { q: "Will this change my name in official documents?", a: "No. The corrected name can be used in your signature, social media, business cards, and daily life. Legal documentation change is optional and entirely up to you." },
@@ -45,16 +43,16 @@ export default function NameCorrection() {
     <Layout minimal>
       <SEOHead title="Name Check & Name Correction Report" description="Expert-led Name Check and Name Correction reports with personalised numerological analysis." canonical="/services/name-correction" jsonLd={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
       <div className="name-ad-page pb-20 lg:pb-0 font-body">
-        <section aria-label="Name Check report" className="relative overflow-hidden isolate">
-          <Button variant="ghost" onClick={scrollToPackages} aria-label="Get Name Check — scroll to package selection" className="block h-auto w-full cursor-pointer rounded-none border-0 bg-transparent p-0 hover:bg-transparent">
-            <picture className="block w-full">
-              <source media="(min-width: 768px)" srcSet={heroDesktop} />
-              <img src={heroMobile} alt="A Small Tweak In Your Name Can Change Your Life — Expert-Led Name Correction Report" className="block h-auto w-full" width={768} height={1661} loading="eager" fetchPriority="high" />
-            </picture>
-          </Button>
+        <PageBanner title="Name Check" subtitle="Discover the numbers behind your name" mark="A" />
+        <section className="mx-auto max-w-3xl px-5 py-12">
+          <h2 className="font-display text-3xl font-semibold text-foreground">What is Name Check?</h2>
+          <p className="mt-3 text-muted-foreground">A Name Check helps you understand the numerological value, compatibility and strengths of your existing name.</p>
+          <ul className="mt-4 list-disc space-y-1 pl-5 marker:text-amber">
+            <li>Know your name number</li><li>Check compatibility</li><li>Understand vibrations</li>
+          </ul>
+          <Button onClick={scrollToPackages} className="mt-6 rounded-full">Book Now</Button>
         </section>
         <NameReportMarquee />
-        <NameReportTrust />
         <NameReportPhilosophy />
         <NameReportPackages selected={selected} onSelect={setSelected} onBook={bookReport} />
         <NameReportTestimonials />
