@@ -1,6 +1,6 @@
-import nameCheckCover from "@/assets/name-check-package.webp";
-import correctionCover from "@/assets/name-correction-package.webp";
-import blueprintCover from "@/assets/complete-name-package.webp";
+import nameCheckCover from "@/assets/my-name-check.png";
+import correctionCover from "@/assets/my-name-correction.png";
+import blueprintCover from "@/assets/my-blueprint.png";
 import { reportMailboxInstruction } from "@/data/reportConfirmation";
 
 export const nameReportOffers = [
